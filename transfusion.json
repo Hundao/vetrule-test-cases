@@ -1,0 +1,245 @@
+{
+  "calculator": "transfusion",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "vetprep-13kg-dog-15-to-35-donor-42",
+      "source": {
+        "title": "Barnette C, Blood Transfusion Calculations (VetPrep, 2021-05-28): 13 kg dog, PCV 15 -> 35, donor PCV 42, BV 90 mL/kg",
+        "url": "https://blog.vetprep.com/blood-transfusion-calculations-a-quick-refresher-for-vet-students"
+      },
+      "input": {
+        "weightKg": 13,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 15,
+        "targetPcv": 35,
+        "productPcv": 42
+      },
+      "expected": {
+        "volumeMl": 557.142857,
+        "displayVolumeMl": 557,
+        "mlPerKgPerPcvPoint": 2.142857,
+        "estimatedBloodVolumeMl": 1170,
+        "warnings": []
+      },
+      "tolerance": 0.001,
+      "note": "13 x 90 x 20 / 42 = 557.14. The article prints 561.6 -> 562 because it rounds 20/42 to 0.48 before multiplying; same formula and inputs."
+    },
+    {
+      "id": "short2012-dovelewis-prbc-1.5-per-point",
+      "source": {
+        "title": "Short et al. 2012 JVECC 22:428 (formula 3 with BV 90 agrees with 1.5 mL/kg per 1 %); DoveLewis 2018 pRBC: '1.5mL/kg should raise the recipient's PCV by 1%'",
+        "url": "https://www.dovelewis.org/sites/default/files/resource-files/DoveLewis_CanineBloodComps-Cryoprecipitate-Form_2018_All.pdf"
+      },
+      "input": {
+        "weightKg": 10,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 20,
+        "targetPcv": 30,
+        "productPcv": 60
+      },
+      "expected": {
+        "volumeMl": 150,
+        "displayVolumeMl": 150,
+        "mlPerKgPerPcvPoint": 1.5,
+        "estimatedBloodVolumeMl": 900,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "10 x 90 x 10 / 60 = 150 = 1.5 x 10 kg x 10 points."
+    },
+    {
+      "id": "dovelewis-whole-blood-2-per-point",
+      "source": {
+        "title": "DoveLewis 2018 canine whole blood: '2mL/kg should raise the recipient's PCV by 1%'",
+        "url": "https://www.dovelewis.org/sites/default/files/resource-files/DoveLewis_CanineBloodComps-Cryoprecipitate-Form_2018_All.pdf"
+      },
+      "input": {
+        "weightKg": 10,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 20,
+        "targetPcv": 30,
+        "productPcv": 45
+      },
+      "expected": {
+        "volumeMl": 200,
+        "displayVolumeMl": 200,
+        "mlPerKgPerPcvPoint": 2.0,
+        "estimatedBloodVolumeMl": 900,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "10 x 90 x 10 / 45 = 200 = 2 x 10 kg x 10 points."
+    },
+    {
+      "id": "reed2014-formula3-cat-4kg",
+      "source": {
+        "title": "Reed et al. 2014 JFMS 16:651, Table 1 formula 3 (BW x 60 x (desired - current PCV) / donor PCV); hand calculation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11164156/"
+      },
+      "input": {
+        "weightKg": 4,
+        "bloodVolumeMlPerKg": 60,
+        "recipientPcv": 12,
+        "targetPcv": 20,
+        "productPcv": 35
+      },
+      "expected": {
+        "volumeMl": 54.857143,
+        "displayVolumeMl": 55,
+        "mlPerKgPerPcvPoint": 1.714286,
+        "estimatedBloodVolumeMl": 240,
+        "warnings": []
+      },
+      "tolerance": 0.001,
+      "note": "4 x 60 = 240; x 8 = 1920; / 35 = 54.857."
+    },
+    {
+      "id": "jutkowitz2002-over-half-blood-volume",
+      "source": {
+        "title": "Jutkowitz et al. 2002 JAVMA 220:1664 massive transfusion: > 1/2 blood volume (90 mL/kg) in 3 h; hand calculation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12051507/"
+      },
+      "input": {
+        "weightKg": 10,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 10,
+        "targetPcv": 35,
+        "productPcv": 45
+      },
+      "expected": {
+        "volumeMl": 500,
+        "displayVolumeMl": 500,
+        "mlPerKgPerPcvPoint": 2.0,
+        "estimatedBloodVolumeMl": 900,
+        "warnings": [
+          "exceedsHalfBloodVolume"
+        ]
+      },
+      "tolerance": 1e-09,
+      "note": "10 x 90 x 25 / 45 = 500 > 450 (half of 900)."
+    }
+  ],
+  "errorCases": [
+    {
+      "id": "target-above-product",
+      "source": {
+        "title": "Vetrule rule: target PCV >= product PCV is refused",
+        "url": null
+      },
+      "input": {
+        "weightKg": 20,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 20,
+        "targetPcv": 50,
+        "productPcv": 45
+      },
+      "expectedError": "targetNotBelowProduct"
+    },
+    {
+      "id": "target-equals-product",
+      "source": {
+        "title": "Vetrule rule: target PCV >= product PCV is refused",
+        "url": null
+      },
+      "input": {
+        "weightKg": 20,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 20,
+        "targetPcv": 45,
+        "productPcv": 45
+      },
+      "expectedError": "targetNotBelowProduct"
+    },
+    {
+      "id": "target-equals-recipient",
+      "source": {
+        "title": "Vetrule rule: target PCV <= patient PCV is refused",
+        "url": null
+      },
+      "input": {
+        "weightKg": 20,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 25,
+        "targetPcv": 25,
+        "productPcv": 60
+      },
+      "expectedError": "targetNotAboveRecipient"
+    },
+    {
+      "id": "target-below-recipient",
+      "source": {
+        "title": "Vetrule rule: target PCV <= patient PCV is refused",
+        "url": null
+      },
+      "input": {
+        "weightKg": 20,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 30,
+        "targetPcv": 25,
+        "productPcv": 60
+      },
+      "expectedError": "targetNotAboveRecipient"
+    },
+    {
+      "id": "pcv-over-100",
+      "source": {
+        "title": "Vetrule rule: PCV must be above 0 and at most 100",
+        "url": null
+      },
+      "input": {
+        "weightKg": 20,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 20,
+        "targetPcv": 30,
+        "productPcv": 101
+      },
+      "expectedError": "pcvOutOfRange"
+    },
+    {
+      "id": "pcv-zero",
+      "source": {
+        "title": "Vetrule rule: PCV must be above 0 and at most 100",
+        "url": null
+      },
+      "input": {
+        "weightKg": 20,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 0,
+        "targetPcv": 30,
+        "productPcv": 60
+      },
+      "expectedError": "pcvOutOfRange"
+    },
+    {
+      "id": "blood-volume-zero",
+      "source": {
+        "title": "Vetrule rule: blood volume factor <= 0 is refused",
+        "url": null
+      },
+      "input": {
+        "weightKg": 20,
+        "bloodVolumeMlPerKg": 0,
+        "recipientPcv": 20,
+        "targetPcv": 30,
+        "productPcv": 60
+      },
+      "expectedError": "bloodVolumeInvalid"
+    },
+    {
+      "id": "weight-zero",
+      "source": {
+        "title": "Vetrule rule: weight range 0.05 to 150 kg",
+        "url": null
+      },
+      "input": {
+        "weightKg": 0,
+        "bloodVolumeMlPerKg": 90,
+        "recipientPcv": 20,
+        "targetPcv": 30,
+        "productPcv": 60
+      },
+      "expectedError": "weightOutOfRange"
+    }
+  ]
+}

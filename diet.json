@@ -1,0 +1,66 @@
+{
+  "calculator": "diet",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "hills-cat-kd-can-260kcal",
+      "source": {
+        "title": "Hill's Taiwan, Prescription Diet k/d chicken can (cat): 1167 kcal/kg, 182 kcal per 156 g can. Expected = label kcal arithmetic.",
+        "url": "https://www.hills.com.tw/cat-food/prescription-diet-kd-chicken-kidney-care-canned"
+      },
+      "input": { "dailyKcal": 260, "form": "wet", "kcalPerKg": 1167, "unitGrams": 156, "unitKcal": 182, "mealsPerDay": 1 },
+      "expected": { "gramsPerDay": 223, "cansPerDay": 1.5, "unitKcalDerived": false },
+      "note": "260 / 182 = 1.43 cans, shown to the nearest 1/4 can = 1.5. 260 / 1.167 = 222.8 g, shown as 223."
+    },
+    {
+      "id": "hills-cat-kd-dry-260kcal",
+      "source": {
+        "title": "Hill's Taiwan, Prescription Diet k/d chicken dry (cat): 4083 kcal/kg. Expected = label kcal arithmetic.",
+        "url": "https://www.hills.com.tw/cat-food/prescription-diet-kd-kidney-care-dry"
+      },
+      "input": { "dailyKcal": 260, "form": "dry", "kcalPerKg": 4083, "mealsPerDay": 1 },
+      "expected": { "gramsPerDay": 64 },
+      "note": "260 / 4.083 = 63.7 g, shown as 64."
+    },
+    {
+      "id": "rc-dog-hepatic-can-500kcal-derived",
+      "source": {
+        "title": "Royal Canin Japan, Hepatic can (dog): 146 kcal/100 g, 200 g can; no per-can figure published, so it is derived. Expected = label kcal arithmetic.",
+        "url": "https://www.royalcanin.com/jp/dogs/products/vet-products/hepatic-4022"
+      },
+      "input": { "dailyKcal": 500, "form": "wet", "kcalPerKg": 1460, "unitGrams": 200, "mealsPerDay": 1 },
+      "expected": { "gramsPerDay": 342, "cansPerDay": 1.75, "unitKcalDerived": true },
+      "note": "Derived 292 kcal per can. 500 / 292 = 1.71 cans, shown as 1.75. 500 / 1.46 = 342.5 g, shown as 342 (half rounds away from zero only at exactly .5; 342.47 rounds down)."
+    },
+    {
+      "id": "hills-cat-kd-can-two-meals",
+      "source": {
+        "title": "Hill's Taiwan, Prescription Diet k/d chicken can (cat): 182 kcal per 156 g can. Expected = label kcal arithmetic.",
+        "url": "https://www.hills.com.tw/cat-food/prescription-diet-kd-chicken-kidney-care-canned"
+      },
+      "input": { "dailyKcal": 260, "form": "wet", "kcalPerKg": 1167, "unitGrams": 156, "unitKcal": 182, "mealsPerDay": 2 },
+      "expected": { "gramsPerDay": 223, "cansPerDay": 1.5, "gramsPerMeal": 111, "cansPerMeal": 0.75, "unitKcalDerived": false },
+      "note": "Per meal: 1.43 / 2 = 0.71 can, shown as 0.75; 222.8 / 2 = 111.4 g, shown as 111."
+    }
+  ],
+  "errorCases": [
+    {
+      "id": "zero-kcal",
+      "source": { "title": "Vetrule rule: daily kcal must be above 0", "url": null },
+      "input": { "dailyKcal": 0, "form": "dry", "kcalPerKg": 4083, "mealsPerDay": 1 },
+      "expectedError": "dailyKcalOutOfRange"
+    },
+    {
+      "id": "seven-meals",
+      "source": { "title": "Vetrule rule: 1 to 6 meals a day", "url": null },
+      "input": { "dailyKcal": 260, "form": "dry", "kcalPerKg": 4083, "mealsPerDay": 7 },
+      "expectedError": "mealsOutOfRange"
+    },
+    {
+      "id": "wet-without-grams",
+      "source": { "title": "Vetrule rule: refuse to calculate when the energy basis is missing", "url": null },
+      "input": { "dailyKcal": 260, "form": "wet", "kcalPerKg": 1167, "mealsPerDay": 1 },
+      "expectedError": "missingEnergyBasis"
+    }
+  ]
+}

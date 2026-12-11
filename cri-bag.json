@@ -1,0 +1,602 @@
+{
+  "calculator": "cri-bag",
+  "formulaVersion": 1,
+  "note": "Drug added to a fluid bag that runs at the patient fluid rate. Convention (Grubb, Table 3 footnote): before adding the drug, remove the same volume of fluid, so the bag volume is the final volume. Weight cancels when the fluid rate is in mL/kg/hr. Maintenance = 50 mL/kg/24 hr = 2.0833 mL/kg/hr. Expected values were re-worked by hand from the formula and match the source.",
+  "excluded": [
+    {
+      "source": "Grubb (IVAPM lecture notes), 20 kg worked example, last paragraph",
+      "claim": "Regardless of the wt, you would add 250 mls of the drug to 1000 mls of the fluid",
+      "why": "The same example computes 500 mL two lines earlier (2500 mg / 5 mg/mL); 250 is an arithmetic error."
+    },
+    {
+      "source": "Grubb (IVAPM lecture notes), Table 3 quick calculation",
+      "claim": "administer 36 microg/kg/min: add 50 mls of 2% lidocaine to 1-L of LRS and administer at 0.5 ml/kg/hr",
+      "why": "50 mL x 20 mg/mL / 1000 mL = 1 mg/mL; x 0.5 mL/kg/hr = 0.5 mg/kg/hr = 8.3 microg/kg/min, not 36."
+    },
+    {
+      "source": "Grubb (IVAPM lecture notes), MLK quick calculation",
+      "claim": "120 mg lidocaine in 500 ml at 10 ml/kg/hr will deliver lidocaine 2.5 mg/kg/hr",
+      "why": "120 / 500 x 10 = 2.4 mg/kg/hr. The morphine (0.2) and ketamine (2.0) lines are right; the lidocaine line is not used."
+    },
+    {
+      "source": "Grubb (IVAPM lecture notes), Table 3 morphine cells other than the three included",
+      "claim": "e.g. 0.5 microg/kg/min at maintenance = 1 ml",
+      "why": "The table rounds to whole mL (0.96 -> 1); only cells equal to the unrounded value are fixtures."
+    }
+  ],
+  "cases": [
+    {
+      "id": "ivapm-t3-lido25-maint",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 25 microg/kg/min at maintenance (50 mL/kg/24 hr) = 36 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 25,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 2.0833333333,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 36
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido25-half",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 25 microg/kg/min at 1/2 maintenance = 72 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 25,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 1.0416666667,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 72
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido25-2x",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 25 microg/kg/min at 2x maintenance = 18 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 25,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 4.1666666667,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 18
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido25-s5",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 25 microg/kg/min at surgical 5 mL/kg/hr = 15 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 25,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 5,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 15
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido25-s10",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 25 microg/kg/min at surgical 10 mL/kg/hr = 7.5 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 25,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 10,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 7.5
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido50-maint",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 50 microg/kg/min at maintenance (50 mL/kg/24 hr) = 72 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 50,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 2.0833333333,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 72
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido50-half",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 50 microg/kg/min at 1/2 maintenance = 144 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 50,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 1.0416666667,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 144
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido50-2x",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 50 microg/kg/min at 2x maintenance = 36 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 50,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 4.1666666667,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 36
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido50-s5",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 50 microg/kg/min at surgical 5 mL/kg/hr = 30 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 50,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 5,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 30
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido50-s10",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 50 microg/kg/min at surgical 10 mL/kg/hr = 15 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 50,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 10,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 15
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido75-maint",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 75 microg/kg/min at maintenance (50 mL/kg/24 hr) = 108 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 75,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 2.0833333333,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 108
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido75-half",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 75 microg/kg/min at 1/2 maintenance = 216 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 75,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 1.0416666667,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 216
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido75-2x",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 75 microg/kg/min at 2x maintenance = 54 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 75,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 4.1666666667,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 54
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido75-s5",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 75 microg/kg/min at surgical 5 mL/kg/hr = 45 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 75,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 5,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 45
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-lido75-s10",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: lidocaine 20 mg/mL into a 1-L bag, 75 microg/kg/min at surgical 10 mL/kg/hr = 22.5 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 75,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 10,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 22.5
+      },
+      "tolerance": 0.01
+    },
+    {
+      "id": "ivapm-t3-morph0.5-s5",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: morphine 15 mg/mL into a 1-L bag, 0.5 microg/kg/min at surgical 5 mL/kg/hr = 0.4 mL (only cells the table did not round)",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 0.5,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 15,
+        "bagMl": 1000,
+        "fluidRate": 5,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 0.4
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-t3-morph1-s10",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: morphine 15 mg/mL into a 1-L bag, 1 microg/kg/min at surgical 10 mL/kg/hr = 0.4 mL (only cells the table did not round)",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 1,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 15,
+        "bagMl": 1000,
+        "fluidRate": 10,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 0.4
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-t3-morph2-s5",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: morphine 15 mg/mL into a 1-L bag, 2 microg/kg/min at surgical 5 mL/kg/hr = 1.6 mL (only cells the table did not round)",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 2,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 15,
+        "bagMl": 1000,
+        "fluidRate": 5,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "drugMl": 1.6
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-t1-fentanyl",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Tables 1 and 2: 500 mL bag at 1 mL/kg/hr, fentanyl 0.005 mg/kg/hr: Add 2.5 mg; 2.5 mg = 50 ml F, remove 50 ml LRS before adding F",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 0.005,
+        "doseRateUnit": "mgPerKgPerHour",
+        "concentrationMgPerMl": 0.05,
+        "bagMl": 500,
+        "fluidRate": 1,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "totalMg": 2.5,
+        "drugMl": 50
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-t2-lidocaine",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 2: 500 mL bag at 1 mL/kg/hr, lidocaine 25 microg/kg/min: Add 750 mg; 750 mg = 37.5 ml, remove 37.5 ml LRS",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 25,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 500,
+        "fluidRate": 1,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "totalMg": 750,
+        "drugMl": 37.5
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-t2-ketamine-0.24",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 2: 500 mL bag at 1 mL/kg/hr, ketamine: Add 60 for 0.12 and 120 mg for 0.24 (no vial strength in the table; only mg is checked, 100 mg/mL is a placeholder)",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 0.24,
+        "doseRateUnit": "mgPerKgPerHour",
+        "concentrationMgPerMl": 100,
+        "bagMl": 500,
+        "fluidRate": 1,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "totalMg": 120
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-t2-hydromorphone",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 2: 500 mL bag at 1 mL/kg/hr, hydromorphone: Add 10 mg for 0.02 (no vial strength in the table; only mg is checked, 2 mg/mL is a placeholder)",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 0.02,
+        "doseRateUnit": "mgPerKgPerHour",
+        "concentrationMgPerMl": 2,
+        "bagMl": 500,
+        "fluidRate": 1,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "totalMg": 10
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-ketamine-quick-2",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes): Add 60 mg (0.6 mls of 100 mg/ml) ketamine to a 1-L bag and run at 2 mls/kg/hr to provide 2 microg/kg/min",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 2,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 100,
+        "bagMl": 1000,
+        "fluidRate": 2,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "totalMg": 60,
+        "drugMl": 0.6
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-ketamine-quick-10",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes): the same 60 mg per 1 L at surgical fluid rate (10 ml/kg/hr) provides 10 microg/kg/min",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "doseRate": 10,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 100,
+        "bagMl": 1000,
+        "fluidRate": 10,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expected": {
+        "totalMg": 60,
+        "drugMl": 0.6
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "ivapm-20kg-example",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes) worked example: 20 kg dog, 5 mg/kg/hr, 2 ml/kg/hr = 40 ml/hr, 1 L, 0.5% drug: 2500 mg, 500 mls of the drug to add",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": {
+        "weightKg": 20,
+        "doseRate": 5,
+        "doseRateUnit": "mgPerKgPerHour",
+        "concentrationMgPerMl": 5,
+        "bagMl": 1000,
+        "fluidRate": 40,
+        "fluidRateUnit": "mlPerHour"
+      },
+      "expected": {
+        "totalMg": 2500,
+        "drugMl": 500,
+        "hoursPerBag": 25,
+        "hourlyMg": 100
+      },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "vetprep-lidocaine-bag",
+      "source": {
+        "title": "VetPrep: 10 kg dog, lidocaine 10 ug/kg/min, 20 mg/ml, maintenance 25 ml/hr, 1 L bag lasts 40 hours: add 12 ml of lidocaine (remove 12 ml first)",
+        "url": "https://blog.vetprep.com/constant-rate-infusions-in-small-animal-veterinary-medicine"
+      },
+      "input": {
+        "weightKg": 10,
+        "doseRate": 10,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 25,
+        "fluidRateUnit": "mlPerHour"
+      },
+      "expected": {
+        "totalMg": 240,
+        "drugMl": 12,
+        "hoursPerBag": 40,
+        "hourlyMg": 6
+      },
+      "tolerance": 0.0001
+    }
+  ],
+  "errorCases": [
+    {
+      "id": "drug-fills-bag",
+      "source": {
+        "title": "Vetrule rule: drug volume >= bag volume is blocked. 5 x 1000 / (2 x 2) = 1250 mL",
+        "url": null
+      },
+      "input": {
+        "doseRate": 5,
+        "doseRateUnit": "mgPerKgPerHour",
+        "concentrationMgPerMl": 2,
+        "bagMl": 1000,
+        "fluidRate": 2,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expectedError": "drugFillsBag"
+    },
+    {
+      "id": "drug-equals-bag",
+      "source": {
+        "title": "Vetrule rule: boundary uses >=. 5 x 1000 / (2 x 2.5) = 1000 mL",
+        "url": null
+      },
+      "input": {
+        "doseRate": 5,
+        "doseRateUnit": "mgPerKgPerHour",
+        "concentrationMgPerMl": 2.5,
+        "bagMl": 1000,
+        "fluidRate": 2,
+        "fluidRateUnit": "mlPerKgPerHour"
+      },
+      "expectedError": "drugFillsBag"
+    },
+    {
+      "id": "ml-per-hour-needs-weight",
+      "source": {
+        "title": "Vetrule rule: weight is needed only when the fluid rate is in mL/hr",
+        "url": null
+      },
+      "input": {
+        "doseRate": 10,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 25,
+        "fluidRateUnit": "mlPerHour"
+      },
+      "expectedError": "weightMissing"
+    },
+    {
+      "id": "fluid-rate-below-minimum",
+      "source": {
+        "title": "Vetrule rule: fluid rate under 0.1 mL/hr is an error",
+        "url": null
+      },
+      "input": {
+        "weightKg": 10,
+        "doseRate": 10,
+        "doseRateUnit": "ugPerKgPerMin",
+        "concentrationMgPerMl": 20,
+        "bagMl": 1000,
+        "fluidRate": 0.05,
+        "fluidRateUnit": "mlPerHour"
+      },
+      "expectedError": "fluidRateBelowMinimum"
+    }
+  ]
+}

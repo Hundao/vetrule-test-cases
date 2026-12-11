@@ -1,0 +1,201 @@
+{
+  "calculator": "potassium",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "cook-heinz-2022-cat-4.8kg-lrs-250ml",
+      "source": {
+        "title": "Cook A, Heinz J. Evaluation and Management of the Hypokalemic Patient. Today's Veterinary Practice, Jul/Aug 2022: Option 2, (120 - 4) x 0.25 = 29 mEq, 29 / 2 = 14.5 mL KCl; limit 0.5 x 4.8 = 2.4 mEq/hr at 20 mL/hr",
+        "url": "https://todaysveterinarypractice.com/internal-medicine/evaluation-and-management-of-the-hypokalemic-patient/"
+      },
+      "input": { "weightKg": 4.8, "targetMEqPerL": 120, "bagMl": 250, "baseFluid": "lactatedRingers", "basePotassiumMEqPerL": 4, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 20 },
+      "expected": { "kclMlDisplayed": 14.5, "addedMEq": 29, "bagMEqPerL": 120, "mEqPerHour": 2.4, "mEqPerKgPerHour": 0.5, "blocked": false, "volumeAfterAdditionMl": 264.5, "warnings": ["kclAboveFivePercentOfBag"] },
+      "tolerance": 1e-9,
+      "note": "Exactly at the 0.5 mEq/kg/hr ceiling: AAHA 2024 says 'does not exceed', so not blocked. 14.5 / 250 = 5.8 % of the bag, so the added-volume note shows."
+    },
+    {
+      "id": "aaha2024-table11-row1-200meq",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11: 10-kg dog at 25 mL/hr, 200 mEq/L added = 0.5 mEq/kg/hr",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 200, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 100.0, "addedMEq": 200, "bagMEqPerL": 200, "mEqPerHour": 5.0, "mEqPerKgPerHour": 0.5, "blocked": false, "volumeAfterAdditionMl": 1100, "warnings": ["kclAboveFivePercentOfBag"] },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "aaha2024-table11-row5-20meq",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11: 20 mEq/L = 0.05 mEq/kg/hr (10-kg dog, 25 mL/hr)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 20, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 10.0, "addedMEq": 20, "bagMEqPerL": 20, "mEqPerHour": 0.5, "mEqPerKgPerHour": 0.05, "blocked": false, "warnings": [] },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "aaha2024-table11-row4-40meq",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11: 40 mEq/L = 0.1 mEq/kg/hr (10-kg dog, 25 mL/hr)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 40, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 20.0, "bagMEqPerL": 40, "mEqPerKgPerHour": 0.1, "blocked": false, "warnings": [] },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "aaha2024-table11-row4-60meq",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11: 60 mEq/L = 0.15 mEq/kg/hr (10-kg dog, 25 mL/hr)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 60, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 30.0, "mEqPerKgPerHour": 0.15, "blocked": false },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "aaha2024-table11-row3-80meq",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11: 80 mEq/L = 0.2 mEq/kg/hr (10-kg dog, 25 mL/hr)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 80, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 40.0, "mEqPerKgPerHour": 0.2, "blocked": false },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "aaha2024-table11-row3-100meq",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11: 100 mEq/L = 0.25 mEq/kg/hr (10-kg dog, 25 mL/hr)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 100, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 50.0, "mEqPerKgPerHour": 0.25, "blocked": false },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "aaha2024-table11-row2-120meq",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11: 120 mEq/L = 0.3 mEq/kg/hr (10-kg dog, 25 mL/hr)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 120, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 60.0, "mEqPerKgPerHour": 0.3, "blocked": false },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "aaha2024-table11-row2-160meq",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11: 160 mEq/L = 0.4 mEq/kg/hr (10-kg dog, 25 mL/hr)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 160, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 80.0, "mEqPerKgPerHour": 0.4, "blocked": false },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "ceiling-above-0.5-blocked",
+      "source": {
+        "title": "Ceiling check built on AAHA 2024 Table 11 inputs: 'ensuring that the supplementation rate does not exceed 0.5 mEq/kg/hr' (2024 AAHA Fluid Therapy Guidelines, JAAHA 60:131-163, p. 147). 220 x 0.025 / 10 = 0.55",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/2024%20AAHA%20Fluid%20Therapy%20Guidelines-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 220, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 110.0, "bagMEqPerL": 220, "mEqPerKgPerHour": 0.55, "blocked": true },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "ceiling-rounding-pushes-over",
+      "source": {
+        "title": "Vetrule rounding rule: KCl shown to 0.1 mL and the 0.5 mEq/kg/hr check runs on the shown volume. 208.32 / 2 = 104.16 mL -> 104.2 mL; 104.2 x 2 = 208.4 mEq/L; 208.4 x 0.024 / 10 = 0.50016 > 0.5 (unrounded 104.16 mL would give 0.499968). Ceiling from 2024 AAHA Fluid Therapy Guidelines p. 147",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/2024%20AAHA%20Fluid%20Therapy%20Guidelines-1.pdf"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 208.32, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 24 },
+      "expected": { "kclMl": 104.16, "kclMlDisplayed": 104.2, "bagMEqPerL": 208.4, "mEqPerHour": 5.0016, "mEqPerKgPerHour": 0.50016, "blocked": true },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "uk-15pct-ampoule",
+      "source": {
+        "title": "Potassium Chloride Concentrate 15% w/v, 150 mg/mL (2 mmol/mL) SmPC; Vetrule converts % with mEq/mL = % x 10 / 74.55: 15 % -> 2.01207 mEq/mL; 20 / 2.01207 = 9.940 mL -> 9.9 mL; 9.9 x 2.01207 = 19.920 mEq/L; x 0.025 / 10 = 0.04980",
+        "url": "https://www.medicines.org.uk/emc/product/15218/smpc/print"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 20, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 15, "stockUnit": "percent", "fluidRateMlPerHour": 25 },
+      "expected": { "stockMEqPerMl": 2.0120724, "kclMl": 9.94, "kclMlDisplayed": 9.9, "bagMEqPerL": 19.919517, "mEqPerKgPerHour": 0.0497988, "blocked": false, "warnings": [] },
+      "tolerance": 1e-6
+    },
+    {
+      "id": "japan-1meq-per-ml-lrs-500ml",
+      "source": {
+        "title": "KCL補正液1mEq/mL (Otsuka, PMDA package insert): 1 mEq/mL. LRS 500 mL (K 4), target 20: (20 - 4) x 0.5 / 1 = 8.0 mL; 20 mEq/L x 0.010 / 5 = 0.04 mEq/kg/hr",
+        "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/180079_3319402A2070_1_05"
+      },
+      "input": { "weightKg": 5, "targetMEqPerL": 20, "bagMl": 500, "baseFluid": "lactatedRingers", "basePotassiumMEqPerL": 4, "stock": 1, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 10 },
+      "expected": { "kclMlDisplayed": 8.0, "addedMEq": 8, "bagMEqPerL": 20, "mEqPerKgPerHour": 0.04, "blocked": false, "warnings": [] },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "small-volume-shows-0.01ml",
+      "source": {
+        "title": "Vetrule rounding rule: below 1 mL KCl shows to 0.01 mL. Saline 100 mL, target 5 mEq/L, 2 mEq/mL: 5 x 0.1 / 2 = 0.25 mL; 5 mEq/L x 0.005 / 3 = 0.008333 mEq/kg/hr",
+        "url": null
+      },
+      "input": { "weightKg": 3, "targetMEqPerL": 5, "bagMl": 100, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 5 },
+      "expected": { "kclMlDisplayed": 0.25, "bagMEqPerL": 5, "mEqPerKgPerHour": 0.0083333333, "blocked": false, "warnings": [] },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "bbraun-hartmann-5.4-dog-10kg-1l",
+      "source": {
+        "title": "B. Braun Ringer-Lactat nach Hartmann, Fachinformation: Kalium 5,4 mmol/l",
+        "url": "https://www.fachinfo.de/fi/pdf/020390"
+      },
+      "input": { "weightKg": 10, "targetMEqPerL": 20, "bagMl": 1000, "baseFluid": "hartmannBBraun", "basePotassiumMEqPerL": 5.4, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 25 },
+      "expected": { "kclMlDisplayed": 7.3, "addedMEq": 14.6, "bagMEqPerL": 20, "mEqPerHour": 0.5, "mEqPerKgPerHour": 0.05, "blocked": false, "warnings": [] },
+      "tolerance": 1e-9,
+      "note": "With the US LRS preset (K 4) the same order would add 16 mEq (8 mL) and the bag would end near 21.4 mEq/L: the reason the presets are product-specific."
+    },
+    {
+      "id": "baxter-hartmann-5-cat-4kg-15pct",
+      "source": {
+        "title": "Baxter Compound Sodium Lactate Solution for Infusion BP (Hartmann's), SmPC section 2: K+ 5 mmol/l",
+        "url": "https://www.medicines.org.uk/emc/product/1812/smpc"
+      },
+      "input": { "weightKg": 4, "targetMEqPerL": 40, "bagMl": 500, "baseFluid": "hartmannBaxter", "basePotassiumMEqPerL": 5, "stock": 15, "stockUnit": "percent", "fluidRateMlPerHour": 10 },
+      "expected": { "stockMEqPerMl": 2.0120724346076457, "kclMlDisplayed": 8.7, "bagMEqPerL": 40.010060362173036, "mEqPerKgPerHour": 0.10002515090543258, "blocked": false, "warnings": [] },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "brazil-19.1pct-ampoule-not-unusual",
+      "source": {
+        "title": "KCl 74.55 g/mol: % w/v × 10 ÷ 74.55 = mmol/mL (19.1 % = 2.562; 7.45 % = 0.999; 15 % = 2.012)",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Potassium-Chloride"
+      },
+      "input": { "weightKg": 20, "targetMEqPerL": 30, "bagMl": 1000, "baseFluid": "saline09", "basePotassiumMEqPerL": 0, "stock": 19.1, "stockUnit": "percent", "fluidRateMlPerHour": 40 },
+      "expected": { "stockMEqPerMl": 2.562038900067069, "kclMl": 11.709424083769633, "kclMlDisplayed": 11.7, "bagMEqPerL": 29.97585513078471, "mEqPerKgPerHour": 0.05995171026156941, "blocked": false, "warnings": [] },
+      "tolerance": 1e-9,
+      "note": "11.71 mL shows as 11.7 (potassium keeps 0.1 mL marks from 1 mL up); the bag follows the drawn 11.7 mL."
+    },
+    {
+      "id": "cook-heinz-entered-in-mmol-per-ml",
+      "source": {
+        "title": "Cook A, Heinz J. Evaluation and Management of the Hypokalemic Patient. Today's Veterinary Practice, Jul/Aug 2022: Option 2, (120 - 4) x 0.25 = 29 mEq, 29 / 2 = 14.5 mL KCl; limit 0.5 x 4.8 = 2.4 mEq/hr at 20 mL/hr",
+        "url": "https://todaysveterinarypractice.com/internal-medicine/evaluation-and-management-of-the-hypokalemic-patient/"
+      },
+      "input": { "weightKg": 4.8, "targetMEqPerL": 120, "bagMl": 250, "baseFluid": "lactatedRingers", "basePotassiumMEqPerL": 4, "stock": 2, "stockUnit": "mmolPerMl", "fluidRateMlPerHour": 20 },
+      "expected": { "kclMlDisplayed": 14.5, "addedMEq": 29, "bagMEqPerL": 120, "mEqPerHour": 2.4, "mEqPerKgPerHour": 0.5, "blocked": false, "volumeAfterAdditionMl": 264.5, "warnings": ["kclAboveFivePercentOfBag"] },
+      "tolerance": 1e-9,
+      "note": "1 mEq K+ = 1 mmol: identical to the mEq/mL case."
+    }
+  ],
+  "refusals": [
+    {
+      "id": "target-not-above-base",
+      "source": {
+        "title": "Vetrule rule: nothing to add when the target is at or below the base fluid's own K (LRS 4 mEq/L, 2024 AAHA Fluid Therapy Guidelines Table 8)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "weightKg": 4.8, "targetMEqPerL": 4, "bagMl": 250, "baseFluid": "lactatedRingers", "basePotassiumMEqPerL": 4, "stock": 2, "stockUnit": "mEqPerMl", "fluidRateMlPerHour": 20 },
+      "error": "targetNotAboveBase"
+    }
+  ]
+}

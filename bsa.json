@@ -1,0 +1,1417 @@
+{
+  "calculator": "bsa",
+  "formulaVersion": 1,
+  "merckRows": [
+    {
+      "id": "merck-dog-0.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (0.5 kg = 0.064 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 0.5,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.064
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-1kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (1 kg = 0.101 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 1,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.101
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-1.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (1.5 kg = 0.132 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 1.5,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.132
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-2kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (2 kg = 0.160 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 2,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.16
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-2.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (2.5 kg = 0.186 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 2.5,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.186
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-3kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (3 kg = 0.210 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 3,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.21
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-3.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (3.5 kg = 0.233 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 3.5,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.233
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-4kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (4 kg = 0.255 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 4,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.255
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-4.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (4.5 kg = 0.275 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 4.5,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.275
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (5 kg = 0.295 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 5,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.295
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-6kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (6 kg = 0.333 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 6,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.333
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-7kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (7 kg = 0.370 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 7,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.37
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-8kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (8 kg = 0.404 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 8,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.404
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-9kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (9 kg = 0.437 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 9,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.437
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-10kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (10 kg = 0.469 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 10,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.469
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-11kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (11 kg = 0.500 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 11,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.5
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-12kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (12 kg = 0.529 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 12,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.529
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-13kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (13 kg = 0.558 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 13,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.558
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-14kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (14 kg = 0.587 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 14,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.587
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-15kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (15 kg = 0.614 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 15,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.614
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-16kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (16 kg = 0.641 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 16,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.641
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-17kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (17 kg = 0.668 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 17,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.668
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-18kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (18 kg = 0.694 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 18,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.694
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-19kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (19 kg = 0.719 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 19,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.719
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-20kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (20 kg = 0.744 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 20,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.744
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-21kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (21 kg = 0.769 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 21,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.769
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-22kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (22 kg = 0.793 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 22,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.793
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-23kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (23 kg = 0.817 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 23,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.817
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-24kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (24 kg = 0.840 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 24,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.84
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-25kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (25 kg = 0.864 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 25,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.864
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-26kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (26 kg = 0.886 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 26,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.886
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-27kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (27 kg = 0.909 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 27,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.909
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-28kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (28 kg = 0.931 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 28,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.931
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-29kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (29 kg = 0.953 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 29,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.953
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-30kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (30 kg = 0.975 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 30,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.975
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-31kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (31 kg = 0.997 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 31,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 0.997
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-32kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (32 kg = 1.018 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 32,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.018
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-33kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (33 kg = 1.039 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 33,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.039
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-34kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (34 kg = 1.060 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 34,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.06
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-35kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (35 kg = 1.081 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 35,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.081
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-36kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (36 kg = 1.101 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 36,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.101
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-37kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (37 kg = 1.121 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 37,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.121
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-38kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (38 kg = 1.142 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 38,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.142
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-39kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (39 kg = 1.162 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 39,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.162
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-40kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (40 kg = 1.181 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 40,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.181
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-41kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (41 kg = 1.201 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 41,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.201
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-42kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (42 kg = 1.220 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 42,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.22
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-43kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (43 kg = 1.240 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 43,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.24
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-44kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (44 kg = 1.259 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 44,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.259
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-45kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (45 kg = 1.278 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 45,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.278
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-46kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (46 kg = 1.297 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 46,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.297
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-47kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (47 kg = 1.315 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 47,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.315
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-48kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (48 kg = 1.334 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 48,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.334
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-49kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (49 kg = 1.352 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 49,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.352
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-50kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (50 kg = 1.371 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 50,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.371
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-51kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (51 kg = 1.389 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 51,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.389
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-52kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (52 kg = 1.407 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 52,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.407
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-53kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (53 kg = 1.425 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 53,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.425
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-54kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (54 kg = 1.443 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 54,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.443
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-dog-55kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Dogs (55 kg = 1.461 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 55,
+        "k": 10.1
+      },
+      "expected": {
+        "displayBSA": 1.461
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-0.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (0.5 kg = 0.063 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 0.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.063
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-1kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (1 kg = 0.100 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 1.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.1
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-1.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (1.5 kg = 0.131 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 1.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.131
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-2kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (2 kg = 0.159 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 2.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.159
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-2.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (2.5 kg = 0.184 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 2.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.184
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-3kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (3 kg = 0.208 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 3.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.208
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-3.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (3.5 kg = 0.231 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 3.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.231
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-4kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (4 kg = 0.252 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 4.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.252
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-4.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (4.5 kg = 0.273 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 4.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.273
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (5 kg = 0.292 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 5.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.292
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-5.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (5.5 kg = 0.312 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 5.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.312
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-6kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (6 kg = 0.330 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 6.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.33
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-6.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (6.5 kg = 0.348 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 6.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.348
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-7kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (7 kg = 0.366 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 7.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.366
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-7.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (7.5 kg = 0.383 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 7.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.383
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-8kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (8 kg = 0.400 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 8.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.4
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-8.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (8.5 kg = 0.416 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 8.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.416
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-9kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (9 kg = 0.433 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 9.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.433
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-9.5kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (9.5 kg = 0.449 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 9.5,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.449
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "merck-cat-10kg",
+      "source": {
+        "title": "Merck Veterinary Manual, Weight to Body Surface Area Conversion for Cats (10 kg = 0.464 m2)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 10.0,
+        "k": 10.0
+      },
+      "expected": {
+        "displayBSA": 0.464
+      },
+      "tolerance": 0
+    }
+  ],
+  "doseCases": [
+    {
+      "id": "dog-10kg-30mg-per-m2",
+      "source": {
+        "title": "Hand calculation: BSA from Merck dog table (10 kg = 0.469) x ordered dose. Dose is a test input, not a recommendation",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 10,
+        "k": 10.1,
+        "doseMgPerM2": 30
+      },
+      "expected": {
+        "totalMg": 14.064014,
+        "displayMg": 14.06,
+        "warnings": [
+          "smallDogMgPerM2"
+        ]
+      },
+      "tolerance": 0.0001,
+      "note": "0.4688005 x 30 = 14.064014. Uses the unrounded BSA (0.469 x 30 would be 14.07)."
+    },
+    {
+      "id": "dog-10kg-0.7mg-per-m2-shows-ug",
+      "source": {
+        "title": "Hand calculation: under 1 mg shows µg to 3 significant figures",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 10,
+        "k": 10.1,
+        "doseMgPerM2": 0.7
+      },
+      "expected": {
+        "totalMg": 0.32816,
+        "displayUg": 328,
+        "warnings": [
+          "smallDogMgPerM2"
+        ]
+      },
+      "tolerance": 1e-06,
+      "note": "0.4688005 x 0.7 = 0.3281603 mg = 328 µg."
+    },
+    {
+      "id": "cat-4kg-25mg-per-m2-2mg-per-ml",
+      "source": {
+        "title": "Hand calculation: BSA from Merck cat table (4 kg = 0.252)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-cats"
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 4,
+        "k": 10.0,
+        "doseMgPerM2": 25,
+        "concentrationMgPerMl": 2
+      },
+      "expected": {
+        "totalMg": 6.299605,
+        "displayMg": 6.3,
+        "volumeMl": 3.149803,
+        "displayVolumeMl": 3.1,
+        "warnings": []
+      },
+      "tolerance": 0.0001,
+      "note": "0.2519842 x 25 = 6.2996 mg; / 2 = 3.1498 mL, shown 3.1 (0.1 mL marks from 1 to 10 mL). Cat: no small-dog caution."
+    },
+    {
+      "id": "dog-25kg-30mg-per-m2",
+      "source": {
+        "title": "Hand calculation: BSA from Merck dog table (25 kg = 0.864)",
+        "url": "https://www.merckvetmanual.com/multimedia/table/weight-to-body-surface-area-conversion-for-dogs"
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 25,
+        "k": 10.1,
+        "doseMgPerM2": 30
+      },
+      "expected": {
+        "totalMg": 25.906136,
+        "displayMg": 25.91,
+        "warnings": []
+      },
+      "tolerance": 0.0001,
+      "note": "0.8635379 x 30 = 25.906. 25 kg: no small-dog caution."
+    }
+  ],
+  "errorCases": [
+    {
+      "id": "weight-zero",
+      "source": {
+        "title": "Vetrule rule: weight range 0.05 to 150 kg",
+        "url": null
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 0,
+        "k": 10.1
+      },
+      "expectedError": "weightOutOfRange"
+    },
+    {
+      "id": "k-zero",
+      "source": {
+        "title": "Vetrule rule: K must be positive",
+        "url": null
+      },
+      "input": {
+        "species": "cat",
+        "weightKg": 4,
+        "k": 0
+      },
+      "expectedError": "constantInvalid"
+    },
+    {
+      "id": "dose-zero",
+      "source": {
+        "title": "Vetrule rule: an entered mg/m2 dose must be positive",
+        "url": null
+      },
+      "input": {
+        "species": "dog",
+        "weightKg": 20,
+        "k": 10.1,
+        "doseMgPerM2": 0
+      },
+      "expectedError": "doseInvalid"
+    }
+  ]
+}

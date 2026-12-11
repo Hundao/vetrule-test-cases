@@ -1,0 +1,106 @@
+{
+  "calculator": "osmolality",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "mdcalc-na125-bun280-glu90-us",
+      "source": {
+        "title": "Calculator check, not a publication: MDCalc Serum Osmolality/Osmolarity (2Na + BUN/2.8 + glucose/18), run 2026-11-11 with Na 125, BUN 280 mg/dL, glucose 90 mg/dL -> 355 mOsm/kg. By hand: 250 + 100 + 5 = 355",
+        "url": "https://www.mdcalc.com/calc/91/serum-osmolality-osmolarity"
+      },
+      "input": { "formula": "a", "sodium": 125, "potassium": null, "glucose": 90, "glucoseUnit": "mgPerDl", "urea": 280, "ureaUnit": "bunMgPerDl", "measured": null },
+      "expected": { "calculated": 355, "calculatedDisplayed": 355, "gap": null },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "mdcalc-na125-urea100-glu5-si",
+      "source": {
+        "title": "Calculator check, not a publication: MDCalc Serum Osmolality/Osmolarity in SI units, run 2026-11-11 with Na 125, BUN 100 mmol/L, glucose 5 mmol/L -> 355 mOsm/kg. By hand: 250 + 100 + 5 = 355",
+        "url": "https://www.mdcalc.com/calc/91/serum-osmolality-osmolarity"
+      },
+      "input": { "formula": "a", "sodium": 125, "potassium": null, "glucose": 5, "glucoseUnit": "mmolPerL", "urea": 100, "ureaUnit": "ureaMmolPerL", "measured": null },
+      "expected": { "calculated": 355, "calculatedDisplayed": 355, "gap": null },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "mdcalc-omni-na145-bun20-glu100",
+      "source": {
+        "title": "Two calculators agree, 2026-11-11: MDCalc 303 and Omni Calculator 303 (alcohol 0) for Na 145, BUN 20 mg/dL, glucose 100 mg/dL. By hand: 290 + 7.142857 + 5.555556 = 302.698",
+        "url": "https://www.omnicalculator.com/health/serum-osmolality"
+      },
+      "input": { "formula": "a", "sodium": 145, "potassium": null, "glucose": 100, "glucoseUnit": "mgPerDl", "urea": 20, "ureaUnit": "bunMgPerDl", "measured": null },
+      "expected": { "calculated": 302.6984127, "calculatedDisplayed": 303, "gap": null },
+      "tolerance": 1e-6
+    },
+    {
+      "id": "eclinpath-formula-b-with-k",
+      "source": {
+        "title": "Formula B as published by Cornell eClinPath (Osmolality = 2(Na + K) + glucose/18 + UN/2.8); no calculator found that uses it, expected worked by hand: 2 x (145 + 4.5) + 7.142857 + 5.555556 = 311.698",
+        "url": "https://eclinpath.com/chemistry/electrolytes/fluid-changes/"
+      },
+      "input": { "formula": "b", "sodium": 145, "potassium": 4.5, "glucose": 100, "glucoseUnit": "mgPerDl", "urea": 20, "ureaUnit": "bunMgPerDl", "measured": null },
+      "expected": { "calculated": 311.6984127, "calculatedDisplayed": 312, "gap": null },
+      "tolerance": 1e-6
+    },
+    {
+      "id": "gap-measured-320",
+      "source": {
+        "title": "Osmolal gap = measured - calculated (Cornell eClinPath). Same inputs as the MDCalc/Omni case plus measured 320: 320 - 302.698 = 17.30",
+        "url": "https://eclinpath.com/chemistry/electrolytes/fluid-changes/"
+      },
+      "input": { "formula": "a", "sodium": 145, "potassium": null, "glucose": 100, "glucoseUnit": "mgPerDl", "urea": 20, "ureaUnit": "bunMgPerDl", "measured": 320 },
+      "expected": { "calculated": 302.6984127, "calculatedDisplayed": 303, "gap": 17.3015873, "gapDisplayed": 17 },
+      "tolerance": 1e-6
+    },
+    {
+      "id": "si-path-matches-us-path",
+      "source": {
+        "title": "Unit conversion check: glucose 100 mg/dL / 18 = 5.555556 mmol/L, BUN 20 mg/dL / 2.8 = 7.142857 mmol/L urea; must equal the MDCalc/Omni case (302.698)",
+        "url": "https://eclinpath.com/chemistry/electrolytes/fluid-changes/"
+      },
+      "input": { "formula": "a", "sodium": 145, "potassium": null, "glucose": 5.5555555556, "glucoseUnit": "mmolPerL", "urea": 7.1428571429, "ureaUnit": "ureaMmolPerL", "measured": null },
+      "expected": { "calculated": 302.6984127, "calculatedDisplayed": 303, "gap": null },
+      "tolerance": 1e-6
+    },
+    {
+      "id": "unit-bun-20-mg-dl",
+      "source": {
+        "title": "Same sample in each unit a lab may report: BUN 20 mg/dL = urea 20 / 2.8 = 7.143 mmol/L = 42.9 mg/dL (× 6.006) = 0.429 g/L; the rounded 42.8 mg/dL (BUN × 2.14) and 7.13 mmol/L give the same whole result. By hand: 290 + 100/18 + urea mmol/L",
+        "url": null
+      },
+      "input": { "formula": "a", "sodium": 145, "potassium": null, "glucose": 100, "glucoseUnit": "mgPerDl", "urea": 20, "ureaUnit": "bunMgPerDl", "measured": null },
+      "expected": { "calculated": 302.6984126984127, "calculatedDisplayed": 303, "gap": null },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "unit-urea-42.8-mg-dl",
+      "source": {
+        "title": "Same sample in each unit a lab may report: BUN 20 mg/dL = urea 20 / 2.8 = 7.143 mmol/L = 42.9 mg/dL (× 6.006) = 0.429 g/L; the rounded 42.8 mg/dL (BUN × 2.14) and 7.13 mmol/L give the same whole result. By hand: 290 + 100/18 + urea mmol/L",
+        "url": null
+      },
+      "input": { "formula": "a", "sodium": 145, "potassium": null, "glucose": 100, "glucoseUnit": "mgPerDl", "urea": 42.8, "ureaUnit": "ureaMgPerDl", "measured": null },
+      "expected": { "calculated": 302.6817626817627, "calculatedDisplayed": 303, "gap": null },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "unit-urea-0.429-g-l",
+      "source": {
+        "title": "Same sample in each unit a lab may report: BUN 20 mg/dL = urea 20 / 2.8 = 7.143 mmol/L = 42.9 mg/dL (× 6.006) = 0.429 g/L; the rounded 42.8 mg/dL (BUN × 2.14) and 7.13 mmol/L give the same whole result. By hand: 290 + 100/18 + urea mmol/L",
+        "url": null
+      },
+      "input": { "formula": "a", "sodium": 145, "potassium": null, "glucose": 100, "glucoseUnit": "mgPerDl", "urea": 0.429, "ureaUnit": "ureaGPerL", "measured": null },
+      "expected": { "calculated": 302.6984126984127, "calculatedDisplayed": 303, "gap": null },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "unit-urea-7.13-mmol-l",
+      "source": {
+        "title": "Same sample in each unit a lab may report: BUN 20 mg/dL = urea 20 / 2.8 = 7.143 mmol/L = 42.9 mg/dL (× 6.006) = 0.429 g/L; the rounded 42.8 mg/dL (BUN × 2.14) and 7.13 mmol/L give the same whole result. By hand: 290 + 100/18 + urea mmol/L",
+        "url": null
+      },
+      "input": { "formula": "a", "sodium": 145, "potassium": null, "glucose": 100, "glucoseUnit": "mgPerDl", "urea": 7.13, "ureaUnit": "ureaMmolPerL", "measured": null },
+      "expected": { "calculated": 302.68555555555554, "calculatedDisplayed": 303, "gap": null },
+      "tolerance": 1e-9
+    }
+  ]
+}

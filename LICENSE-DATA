@@ -1,0 +1,11 @@
+The test case files (*.json) in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "Vetrule test cases, https://github.com/Hundao/vetrule-test-cases".
+
+This covers Vetrule's own cases, inputs, expected values and notes. Values quoted from published
+sources (for example the Merck Veterinary Manual's weight to body surface area tables, the AAHA
+guidelines, and product labels) are cited in each case's "source" and remain under their publishers'
+terms; they are not relicensed here.
+
+The code in this repository (run-example.mjs) is under the MIT License (LICENSE).

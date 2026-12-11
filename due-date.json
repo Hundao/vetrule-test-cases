@@ -1,0 +1,42 @@
+{
+  "calculator": "due-date",
+  "formulaVersion": 1,
+  "note": "Day 0 is the reference day. Expected dates are hand-worked with Python datetime.date + timedelta (independent of Foundation). Offsets: Merck Veterinary Manual, Whelping and Queening in Dogs and Cats (Davidson, full review Jun 2025): bitch 64-66 d from LH surge, 56-58 d from first day of diestrus, 58-72 d from first permitted breeding; queen 64-66 d from the copulation-induced LH surge. Concannon, WSAVA 2002: 64, 65 or 66 d after the LH surge (Day 0). Romagnoli, WSAVA 2006: 62-64 d from ovulation, 56-58 d from cytological dioestrus D1.",
+  "cases": [
+    { "id": "dog-lh", "source": { "title": "Merck: 64-66 d from the LH surge; Concannon 2002: 64, 65 or 66 d after the LH surge (Day 0)", "url": "https://www.merckvetmanual.com/management-and-nutrition/management-of-reproduction-dogs-and-cats/whelping-and-queening-in-dogs-and-cats" },
+      "input": { "reference": "dogLHSurge", "date": "2026-01-16", "today": "2026-01-20" },
+      "expected": { "windowStart": "2026-03-21", "windowEnd": "2026-03-23", "mostLikely": "2026-03-22", "daysUntilWindowStart": 60, "warnings": [] } },
+    { "id": "dog-ovulation", "source": { "title": "Romagnoli WSAVA 2006: 62-64 d from ovulation", "url": "https://vin.com/doc/?id=3859254" },
+      "input": { "reference": "dogOvulation", "date": "2026-01-18", "today": "2026-01-20" },
+      "expected": { "windowStart": "2026-03-21", "windowEnd": "2026-03-23", "mostLikely": "2026-03-22", "daysUntilWindowStart": 60, "warnings": [] } },
+    { "id": "dog-diestrus", "source": { "title": "Merck: 56-58 d from the first day of diestrus", "url": "https://www.merckvetmanual.com/management-and-nutrition/management-of-reproduction-dogs-and-cats/whelping-and-queening-in-dogs-and-cats" },
+      "input": { "reference": "dogCytologicDiestrusDay1", "date": "2026-01-25", "today": "2026-01-25" },
+      "expected": { "windowStart": "2026-03-22", "windowEnd": "2026-03-24", "mostLikely": "2026-03-23", "daysUntilWindowStart": 56, "warnings": [] } },
+    { "id": "dog-breeding", "source": { "title": "Merck: 58-72 d from the first instance that the female permitted breeding", "url": "https://www.merckvetmanual.com/management-and-nutrition/management-of-reproduction-dogs-and-cats/whelping-and-queening-in-dogs-and-cats" },
+      "input": { "reference": "dogFirstBreeding", "date": "2026-01-10", "today": "2026-01-10" },
+      "expected": { "windowStart": "2026-03-09", "windowEnd": "2026-03-23", "mostLikely": null, "daysUntilWindowStart": 58, "warnings": ["breedingDateImprecise"] } },
+    { "id": "dog-leap-day", "source": { "title": "Merck 64-66 d; window crosses the year end and 2028-02-29", "url": "https://www.merckvetmanual.com/management-and-nutrition/management-of-reproduction-dogs-and-cats/whelping-and-queening-in-dogs-and-cats" },
+      "input": { "reference": "dogLHSurge", "date": "2027-12-27", "today": "2027-12-27" },
+      "expected": { "windowStart": "2028-02-29", "windowEnd": "2028-03-02", "mostLikely": "2028-03-01", "daysUntilWindowStart": 64, "warnings": [] } },
+    { "id": "dog-year-end", "source": { "title": "Merck 64-66 d; reference on 31 December", "url": "https://www.merckvetmanual.com/management-and-nutrition/management-of-reproduction-dogs-and-cats/whelping-and-queening-in-dogs-and-cats" },
+      "input": { "reference": "dogLHSurge", "date": "2027-12-31", "today": "2027-12-31" },
+      "expected": { "windowStart": "2028-03-04", "windowEnd": "2028-03-06", "mostLikely": "2028-03-05", "daysUntilWindowStart": 64, "warnings": [] } },
+    { "id": "cat-first-mating", "source": { "title": "Merck: parturition in the queen occurs 64-66 d from the LH surge triggered by copulation", "url": "https://www.merckvetmanual.com/management-and-nutrition/management-of-reproduction-dogs-and-cats/whelping-and-queening-in-dogs-and-cats" },
+      "input": { "reference": "catFirstMating", "date": "2026-11-11", "today": "2026-11-11" },
+      "expected": { "windowStart": "2027-01-14", "windowEnd": "2027-01-16", "mostLikely": null, "daysUntilWindowStart": 64, "warnings": [] } },
+    { "id": "reference-in-future", "source": { "title": "Vetrule rule: a reference date after today is flagged, not blocked", "url": null },
+      "input": { "reference": "dogLHSurge", "date": "2026-01-16", "today": "2026-01-10" },
+      "expected": { "windowStart": "2026-03-21", "windowEnd": "2026-03-23", "mostLikely": "2026-03-22", "daysUntilWindowStart": 70, "warnings": ["referenceInFuture"] } },
+    { "id": "past-window", "source": { "title": "Vetrule rule: today after the window end is flagged", "url": null },
+      "input": { "reference": "dogLHSurge", "date": "2026-01-16", "today": "2026-03-24" },
+      "expected": { "windowStart": "2026-03-21", "windowEnd": "2026-03-23", "mostLikely": "2026-03-22", "daysUntilWindowStart": -3, "warnings": ["pastWindow"] } }
+  ],
+  "timeZoneCases": [
+    { "id": "dst-fall-back", "source": { "title": "Picker date at local midnight in New York; adding 65 x 86400 s crosses the 2026-11-01 fall-back and lands on 2026-11-04 23:00", "url": null },
+      "input": { "reference": "dogLHSurge", "date": "2026-09-01", "pickerTimeZone": "America/New_York", "displayTimeZone": "America/New_York" },
+      "expected": { "referenceShown": "2026-09-01", "mostLikely": "2026-11-05", "naiveMostLikely": "2026-11-04" } },
+    { "id": "tz-travel", "source": { "title": "Entered in Taipei, viewed in Los Angeles: Taipei midnight 2026-01-16 is 2026-01-15 08:00 in LA", "url": null },
+      "input": { "reference": "dogLHSurge", "date": "2026-01-16", "pickerTimeZone": "Asia/Taipei", "displayTimeZone": "America/Los_Angeles" },
+      "expected": { "referenceShown": "2026-01-16", "mostLikely": "2026-03-22", "naiveReferenceShown": "2026-01-15" } }
+  ]
+}

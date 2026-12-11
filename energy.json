@@ -1,0 +1,60 @@
+{
+  "calculator": "energy",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "aaha2021-box1-dog-4.5kg-neutered",
+      "source": {
+        "title": "AAHA 2021 Nutrition and Weight Management Guidelines, Box 1 (example for a 10 lb neutered dog)",
+        "url": "https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/nutritiongl_box1.pdf"
+      },
+      "input": { "species": "dog", "weightKg": 4.5, "factor": 1.4 },
+      "expected": { "rerKcal": 216, "derKcal": 302 },
+      "tolerance": { "rerKcal": 1, "derKcal": 1 },
+      "note": "AAHA rounds RER to 216 before multiplying (216 x 1.4 = 302.4). Unrounded RER 216.3 x 1.4 = 302.8, shown as 303, inside the 1 kcal tolerance."
+    },
+    {
+      "id": "aaha2021-box1-kg-power",
+      "source": {
+        "title": "AAHA 2021 Nutrition and Weight Management Guidelines, Box 1 (calculator steps: 4.5^0.75 = 3.09)",
+        "url": "https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/nutritiongl_box1.pdf"
+      },
+      "input": { "species": "cat", "weightKg": 4.5, "factor": 1.0 },
+      "expected": { "rerKcal": 216, "derKcal": 216 },
+      "tolerance": { "rerKcal": 1, "derKcal": 1 },
+      "note": "Same RER formula for cats and dogs (70 x kg^0.75). Factor 1.0 makes DER equal RER."
+    }
+  ],
+  "errorCases": [
+    {
+      "id": "weight-zero",
+      "source": { "title": "Vetrule rule: weight range 0.05 to 150 kg", "url": null },
+      "input": { "species": "dog", "weightKg": 0, "factor": 1.6 },
+      "expectedError": "weightOutOfRange"
+    },
+    {
+      "id": "weight-negative",
+      "source": { "title": "Vetrule rule: weight range 0.05 to 150 kg", "url": null },
+      "input": { "species": "cat", "weightKg": -3, "factor": 1.2 },
+      "expectedError": "weightOutOfRange"
+    },
+    {
+      "id": "weight-too-heavy",
+      "source": { "title": "Vetrule rule: weight range 0.05 to 150 kg", "url": null },
+      "input": { "species": "dog", "weightKg": 151, "factor": 1.6 },
+      "expectedError": "weightOutOfRange"
+    },
+    {
+      "id": "factor-too-high",
+      "source": { "title": "Vetrule rule: factor 0.5 to 11.0 (AAHA heavy work tops out at 11.0)", "url": null },
+      "input": { "species": "dog", "weightKg": 20, "factor": 12 },
+      "expectedError": "factorOutOfRange"
+    },
+    {
+      "id": "factor-too-low",
+      "source": { "title": "Vetrule rule: factor 0.5 to 11.0", "url": null },
+      "input": { "species": "cat", "weightKg": 4, "factor": 0.4 },
+      "expectedError": "factorOutOfRange"
+    }
+  ]
+}

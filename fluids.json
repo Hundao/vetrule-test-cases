@@ -1,0 +1,86 @@
+{
+  "calculator": "fluids",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "aaha2024-table11-dog-10kg-maintenance",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 11 header: 60 mL/kg/day for a 10-kg dog (25 mL/hr)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "species": "dog", "weightKg": 10, "maintenance": "perKg", "pediatric": false, "dehydrationPercent": 0, "replacementHours": null, "lossesMl": 0, "lossesHours": null, "dropFactor": 60 },
+      "expected": { "maintenanceMlPerDay": 600, "totalMlPerHour": 25.0, "deficitMl": 0 },
+      "tolerance": 0.05
+    },
+    {
+      "id": "aaha2024-trends-dog-10kg-6pct-deficit",
+      "source": {
+        "title": "AAHA Trends, August 2024 case (2024 AAHA Fluid Therapy Guidelines): 10 kg dog, 6% dehydration, deficit 0.06 x 10 = 0.6 L",
+        "url": "https://www.aaha.org/trends-magazine/august-2024/2024-aaha-fluid-therapy-guidelines-for-dogs-and-cats/"
+      },
+      "input": { "species": "dog", "weightKg": 10, "maintenance": "perKg", "pediatric": false, "dehydrationPercent": 6, "replacementHours": 12, "lossesMl": 0, "lossesHours": null, "dropFactor": 60 },
+      "expected": { "deficitMl": 600, "replacementMlPerHour": 50.0, "maintenanceMlPerDay": 600, "totalMlPerHour": 75.0 },
+      "tolerance": 0.05,
+      "note": "The article's 92 mL/hr total used a puppy maintenance figure it does not state; only the 600 mL deficit is taken from it. 600 / 12 h = 50 mL/hr, plus 25 mL/hr maintenance."
+    },
+    {
+      "id": "aaha2024-table9-cat-perkg",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 9: cat maintenance 40 mL/kg/day",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "species": "cat", "weightKg": 4, "maintenance": "perKg", "pediatric": false, "dehydrationPercent": 0, "replacementHours": null, "lossesMl": 0, "lossesHours": null, "dropFactor": 60 },
+      "expected": { "maintenanceMlPerDay": 160, "totalMlPerHour": 6.7 },
+      "tolerance": 0.05
+    },
+    {
+      "id": "aaha2024-table9-dog-metabolic",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 9: dog maintenance 132 x BW(kg)^0.75 mL/day (no worked example; expected = the published formula)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "species": "dog", "weightKg": 10, "maintenance": "metabolic", "pediatric": false, "dehydrationPercent": 0, "replacementHours": null, "lossesMl": 0, "lossesHours": null, "dropFactor": 60 },
+      "expected": { "maintenanceMlPerDay": 742, "totalMlPerHour": 30.9 },
+      "tolerance": 0.5
+    },
+    {
+      "id": "aaha2024-table9-cat-pediatric",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines, Table 9: pediatric cat = 2.5 x adult dose (40 mL/kg/day)",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/FluidTherapyGL_TablesFigures-1.pdf"
+      },
+      "input": { "species": "cat", "weightKg": 1, "maintenance": "perKg", "pediatric": true, "dehydrationPercent": 0, "replacementHours": null, "lossesMl": 0, "lossesHours": null, "dropFactor": 60 },
+      "expected": { "maintenanceMlPerDay": 100, "totalMlPerHour": 4.2 },
+      "tolerance": 0.05
+    }
+  ],
+  "dripCases": [
+    {
+      "id": "essex-drip-125mlhr-20gtt",
+      "source": {
+        "title": "University of Essex, Numeracy for Nursing: Drip Rates (1,000 mL over 8 h on a 20 drops/mL set = 41.67, 42 drops/min)",
+        "url": "https://open.essex.ac.uk/pluginfile.php/29059/mod_resource/content/3/04-06-14%20Drip%20Rates%20Booklet.pdf"
+      },
+      "input": { "mlPerHour": 125, "dropFactor": 20 },
+      "expected": { "dropsPerMinute": 42 }
+    },
+    {
+      "id": "essex-drip-125mlhr-15gtt",
+      "source": {
+        "title": "University of Essex, Numeracy for Nursing: Drip Rates (1,000 mL over 8 h on a 15 drops/mL set = about 31 drops/min)",
+        "url": "https://open.essex.ac.uk/pluginfile.php/29059/mod_resource/content/3/04-06-14%20Drip%20Rates%20Booklet.pdf"
+      },
+      "input": { "mlPerHour": 125, "dropFactor": 15 },
+      "expected": { "dropsPerMinute": 31 }
+    },
+    {
+      "id": "microdrip-equals-mlhr",
+      "source": {
+        "title": "Numeracy for Nursing: on a 60 drops/mL microdrip set, drops per minute equal mL per hour",
+        "url": "https://open.essex.ac.uk/pluginfile.php/29059/mod_resource/content/3/04-06-14%20Drip%20Rates%20Booklet.pdf"
+      },
+      "input": { "mlPerHour": 25, "dropFactor": 60 },
+      "expected": { "dropsPerMinute": 25 }
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "calculator": "dilution",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "kent-10pct-to-500ml-2pct",
+      "source": {
+        "title": "University of Kent SLAS, Pharmacy Calculations C1V1 = C2V2, Substitute Quantities example 1: 10 % to make 500 mL of 2 % = 100 mL",
+        "url": "https://mathcentre.lboro.ac.uk/resources/uploaded/c1v1c2v2.pdf"
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 10,
+        "stockUnit": "percent",
+        "stockMl": null,
+        "finalConcentration": 2,
+        "finalUnit": "percent",
+        "finalMl": 500
+      },
+      "expected": {
+        "stockMl": 100,
+        "displayStockMl": 100,
+        "diluentMl": 400,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "2 x 500 / 10 = 100; dilute up to 500 mL (about 400 mL diluent)."
+    },
+    {
+      "id": "kent-5pct-to-80ml-0.4pct",
+      "source": {
+        "title": "University of Kent SLAS, Pharmacy Calculations C1V1 = C2V2, Substitute Quantities example 2: 5 % to make 80 mL of 0.4 % = 6.4 mL",
+        "url": "https://mathcentre.lboro.ac.uk/resources/uploaded/c1v1c2v2.pdf"
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 5,
+        "stockUnit": "percent",
+        "stockMl": null,
+        "finalConcentration": 0.4,
+        "finalUnit": "percent",
+        "finalMl": 80
+      },
+      "expected": {
+        "stockMl": 6.4,
+        "displayStockMl": 6.4,
+        "diluentMl": 73.6,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "0.4 x 80 / 5 = 6.4."
+    },
+    {
+      "id": "pj2025-20pct-to-300ml-0.25pct",
+      "source": {
+        "title": "Kumwenda et al., Medication maths: dilutions, Pharm J 2025;314(7995): V1 = (0.25 x 300) / 20 = 3.75 mL",
+        "url": "https://pharmaceutical-journal.com/article/ld/medication-maths-dilutions"
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 20,
+        "stockUnit": "percent",
+        "stockMl": null,
+        "finalConcentration": 0.25,
+        "finalUnit": "percent",
+        "finalMl": 300
+      },
+      "expected": {
+        "stockMl": 3.75,
+        "displayStockMl": 3.8,
+        "diluentMl": 296.25,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "Shown 3.8 mL (half away from zero at 0.1 mL marks); drawn 3.8 gives 0.2533 %, 1.3 % off, no warning. The article then rounds to 3.5 mL by the question's own rule; not used."
+    },
+    {
+      "id": "percent-to-mg-per-ml",
+      "source": {
+        "title": "Hand calculation: 2 % = 20 mg/mL",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 2,
+        "stockUnit": "percent",
+        "stockMl": null,
+        "finalConcentration": 5,
+        "finalUnit": "mgPerMl",
+        "finalMl": 10
+      },
+      "expected": {
+        "stockMl": 2.5,
+        "displayStockMl": 2.5,
+        "diluentMl": 7.5,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "5 x 10 / 20 = 2.5."
+    },
+    {
+      "id": "mg-to-ug-per-ml",
+      "source": {
+        "title": "Hand calculation: 10 µg/mL = 0.01 mg/mL",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 0.5,
+        "stockUnit": "mgPerMl",
+        "stockMl": null,
+        "finalConcentration": 10,
+        "finalUnit": "ugPerMl",
+        "finalMl": 50
+      },
+      "expected": {
+        "stockMl": 1.0,
+        "displayStockMl": 1.0,
+        "diluentMl": 49,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "0.01 x 50 / 0.5 = 1."
+    },
+    {
+      "id": "solve-final-concentration",
+      "source": {
+        "title": "Hand calculation",
+        "url": null
+      },
+      "input": {
+        "solveFor": "finalConcentration",
+        "stockConcentration": 50,
+        "stockUnit": "mgPerMl",
+        "stockMl": 2,
+        "finalConcentration": null,
+        "finalUnit": "mgPerMl",
+        "finalMl": 20
+      },
+      "expected": {
+        "finalMgPerMl": 5,
+        "diluentMl": 18,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "50 x 2 / 20 = 5 mg/mL = 0.5 %."
+    },
+    {
+      "id": "solve-final-volume",
+      "source": {
+        "title": "Hand calculation",
+        "url": null
+      },
+      "input": {
+        "solveFor": "finalVolume",
+        "stockConcentration": 20,
+        "stockUnit": "mgPerMl",
+        "stockMl": 5,
+        "finalConcentration": 2,
+        "finalUnit": "mgPerMl",
+        "finalMl": null
+      },
+      "expected": {
+        "finalMl": 50,
+        "diluentMl": 45,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "20 x 5 / 2 = 50."
+    },
+    {
+      "id": "solve-stock-concentration",
+      "source": {
+        "title": "Hand calculation: the reverse of the 2 % = 20 mg/mL case",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockConcentration",
+        "stockConcentration": null,
+        "stockUnit": "mgPerMl",
+        "stockMl": 2.5,
+        "finalConcentration": 5,
+        "finalUnit": "mgPerMl",
+        "finalMl": 10
+      },
+      "expected": {
+        "stockMgPerMl": 20,
+        "diluentMl": 7.5,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "5 x 10 / 2.5 = 20 mg/mL = 2 %."
+    },
+    {
+      "id": "both-percent-50-to-5",
+      "source": {
+        "title": "Hand calculation",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 50,
+        "stockUnit": "percent",
+        "stockMl": null,
+        "finalConcentration": 5,
+        "finalUnit": "percent",
+        "finalMl": 500
+      },
+      "expected": {
+        "stockMl": 50,
+        "displayStockMl": 50,
+        "diluentMl": 450,
+        "warnings": []
+      },
+      "tolerance": 1e-09,
+      "note": "5 x 500 / 50 = 50."
+    },
+    {
+      "id": "below-syringe-resolution",
+      "source": {
+        "title": "Hand calculation: under 0.01 mL warns",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 1,
+        "stockUnit": "mgPerMl",
+        "stockMl": null,
+        "finalConcentration": 0.01,
+        "finalUnit": "mgPerMl",
+        "finalMl": 0.5
+      },
+      "expected": {
+        "stockMl": 0.005,
+        "diluentMl": 0.495,
+        "warnings": [
+          "belowSyringeResolution"
+        ]
+      },
+      "tolerance": 1e-09,
+      "note": "0.01 x 0.5 / 1 = 0.005."
+    }
+  ],
+  "errorCases": [
+    {
+      "id": "final-stronger-than-stock",
+      "source": {
+        "title": "Vetrule rule: C2 >= C1 is not a dilution",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 5,
+        "stockUnit": "mgPerMl",
+        "stockMl": null,
+        "finalConcentration": 10,
+        "finalUnit": "mgPerMl",
+        "finalMl": 10
+      },
+      "expectedError": "notADilution"
+    },
+    {
+      "id": "same-concentration",
+      "source": {
+        "title": "Vetrule rule: C2 = C1 needs no dilution",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 1,
+        "stockUnit": "percent",
+        "stockMl": null,
+        "finalConcentration": 10,
+        "finalUnit": "mgPerMl",
+        "finalMl": 10
+      },
+      "expectedError": "notADilution"
+    },
+    {
+      "id": "stock-volume-not-below-final",
+      "source": {
+        "title": "Vetrule rule: V1 >= V2 is refused",
+        "url": null
+      },
+      "input": {
+        "solveFor": "finalConcentration",
+        "stockConcentration": 20,
+        "stockUnit": "mgPerMl",
+        "stockMl": 10,
+        "finalConcentration": null,
+        "finalUnit": "mgPerMl",
+        "finalMl": 10
+      },
+      "expectedError": "finalVolumeNotLarger"
+    },
+    {
+      "id": "missing-known-field",
+      "source": {
+        "title": "Vetrule rule: three fields are required",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 20,
+        "stockUnit": "mgPerMl",
+        "stockMl": null,
+        "finalConcentration": null,
+        "finalUnit": "mgPerMl",
+        "finalMl": 10
+      },
+      "expectedError": "missingInput"
+    },
+    {
+      "id": "negative-value",
+      "source": {
+        "title": "Vetrule rule: known values must be positive",
+        "url": null
+      },
+      "input": {
+        "solveFor": "stockVolume",
+        "stockConcentration": 20,
+        "stockUnit": "mgPerMl",
+        "stockMl": null,
+        "finalConcentration": 2,
+        "finalUnit": "mgPerMl",
+        "finalMl": -10
+      },
+      "expectedError": "valueInvalid"
+    }
+  ]
+}

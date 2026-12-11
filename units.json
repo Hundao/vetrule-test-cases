@@ -1,0 +1,26 @@
+{
+  "calculator": "units",
+  "formulaVersion": 1,
+  "cases": [
+    { "id": "lb-kg", "source": { "title": "International yard and pound agreement (1959): 1 lb = 0.45359237 kg exactly", "url": "https://www.nist.gov/pml/owm/si-units-mass" },
+      "input": { "value": 1, "from": "lb", "to": "kg" }, "expected": 0.45359237, "tolerance": 1e-12 },
+    { "id": "oz-g", "source": { "title": "NIST: 1 avoirdupois ounce = 28.349523125 g exactly", "url": "https://www.nist.gov/pml/owm/si-units-mass" },
+      "input": { "value": 1, "from": "oz", "to": "g" }, "expected": 28.349523125, "tolerance": 1e-9 },
+    { "id": "mg-ug", "source": { "title": "SI prefixes: 1 mg = 1000 mcg", "url": "https://www.nist.gov/pml/owm/metric-si-prefixes" },
+      "input": { "value": 1, "from": "mg", "to": "ug" }, "expected": 1000, "tolerance": 1e-9 },
+    { "id": "c-f-freezing", "source": { "title": "Definition: °F = °C x 9/5 + 32", "url": "https://www.nist.gov/pml/owm/si-units-temperature" },
+      "input": { "value": 0, "from": "c", "to": "f" }, "expected": 32, "tolerance": 1e-9 },
+    { "id": "c-f-38.5", "source": { "title": "Definition: °F = °C x 9/5 + 32 (38.5 °C = 101.3 °F)", "url": "https://www.nist.gov/pml/owm/si-units-temperature" },
+      "input": { "value": 38.5, "from": "c", "to": "f" }, "expected": 101.3, "tolerance": 1e-9 },
+    { "id": "floz-ml", "source": { "title": "NIST: 1 US fluid ounce = 29.5735295625 mL", "url": "https://www.nist.gov/pml/owm/si-units-volume" },
+      "input": { "value": 1, "from": "flOz", "to": "ml" }, "expected": 29.5735295625, "tolerance": 1e-6 },
+    { "id": "tsp-ml", "source": { "title": "US FDA / NIST metric labeling: 1 medical teaspoon = 5 mL (not the 4.93 mL US customary teaspoon)", "url": "https://www.fda.gov/media/88128/download" },
+      "input": { "value": 1, "from": "tsp", "to": "ml" }, "expected": 5, "tolerance": 1e-12 },
+    { "id": "tbsp-ml", "source": { "title": "US FDA / NIST metric labeling: 1 medical tablespoon = 15 mL", "url": "https://www.fda.gov/media/88128/download" },
+      "input": { "value": 1, "from": "tbsp", "to": "ml" }, "expected": 15, "tolerance": 1e-12 },
+    { "id": "cc-ml", "source": { "title": "1 cc = 1 cm³ = 1 mL", "url": "https://www.nist.gov/pml/owm/si-units-volume" },
+      "input": { "value": 3, "from": "cc", "to": "ml" }, "expected": 3, "tolerance": 1e-12 },
+    { "id": "percent-mgml", "source": { "title": "Percent w/v: 1% = 1 g/100 mL = 10 mg/mL", "url": null },
+      "input": { "value": 2, "from": "percent", "to": "mgPerMl" }, "expected": 20, "tolerance": 1e-12 }
+  ]
+}

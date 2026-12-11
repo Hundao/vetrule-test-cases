@@ -1,0 +1,83 @@
+{
+  "calculator": "dose-cri",
+  "formulaVersion": 1,
+  "criCases": [
+    {
+      "id": "ivapm-lidocaine-25-maintenance-1L",
+      "source": {
+        "title": "Grubb T, Constant Rate Infusions: Don't Cry - Use CRI (IVAPM lecture notes, undated), Table 3: lidocaine 20 mg/mL into a 1 L bag, 25 mcg/kg/min at maintenance 50 mL/kg/24 h = 36 mL",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": { "weightKg": 10, "doseRate": 25, "doseRateUnit": "ugPerKgPerMin", "concentrationMgPerMl": 20, "containerMl": 1000, "pumpMlPerHour": 20.833333333 },
+      "expected": { "drugMl": 36.0 },
+      "tolerance": 0.05,
+      "note": "Weight cancels out of the table; 10 kg at 50 mL/kg/day is 20.83 mL/hr."
+    },
+    {
+      "id": "ivapm-lidocaine-50-half-maintenance",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: 50 mcg/kg/min at 1/2 maintenance = 144 mL per 1 L",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": { "weightKg": 10, "doseRate": 50, "doseRateUnit": "ugPerKgPerMin", "concentrationMgPerMl": 20, "containerMl": 1000, "pumpMlPerHour": 10.416666667 },
+      "expected": { "drugMl": 144.0 },
+      "tolerance": 0.05
+    },
+    {
+      "id": "ivapm-lidocaine-75-surgical-10",
+      "source": {
+        "title": "Grubb (IVAPM lecture notes), Table 3: 75 mcg/kg/min at 10 mL/kg/hr = 22.5 mL per 1 L",
+        "url": "https://canadianveterinarians.net/media/he2lvokj/constant-rate-infusions-2023.pdf"
+      },
+      "input": { "weightKg": 10, "doseRate": 75, "doseRateUnit": "ugPerKgPerMin", "concentrationMgPerMl": 20, "containerMl": 1000, "pumpMlPerHour": 100 },
+      "expected": { "drugMl": 22.5 },
+      "tolerance": 0.05
+    },
+    {
+      "id": "vetprep-lidocaine-neat-rate",
+      "source": {
+        "title": "VetPrep, CRIs in small animal medicine: 10 kg dog, lidocaine 10 mcg/kg/min, 20 mg/mL = 0.3 mL/hr undiluted",
+        "url": "https://blog.vetprep.com/constant-rate-infusions-in-small-animal-veterinary-medicine"
+      },
+      "input": { "weightKg": 10, "doseRate": 10, "doseRateUnit": "ugPerKgPerMin", "concentrationMgPerMl": 20, "containerMl": 50, "pumpMlPerHour": 5 },
+      "expected": { "neatMlPerHour": 0.3, "hourlyMg": 6.0 },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "vetprep-fentanyl-neat-rate",
+      "source": {
+        "title": "VetPrep: 20 kg dog, fentanyl 4 mcg/kg/hr, 50 mcg/mL = 1.6 mL/hr undiluted",
+        "url": "https://blog.vetprep.com/constant-rate-infusions-in-small-animal-veterinary-medicine"
+      },
+      "input": { "weightKg": 20, "doseRate": 4, "doseRateUnit": "ugPerKgPerHour", "concentrationMgPerMl": 0.05, "containerMl": 50, "pumpMlPerHour": 5 },
+      "expected": { "neatMlPerHour": 1.6, "hourlyMg": 0.08 },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "vetprep-ketamine-hourly",
+      "source": {
+        "title": "VetPrep: 4 kg cat, ketamine 5 mcg/kg/min = 0.3 mg/kg/hr = 1.2 mg/hr",
+        "url": "https://blog.vetprep.com/constant-rate-infusions-in-small-animal-veterinary-medicine"
+      },
+      "input": { "weightKg": 4, "doseRate": 5, "doseRateUnit": "ugPerKgPerMin", "concentrationMgPerMl": 100, "containerMl": 10, "pumpMlPerHour": 1 },
+      "expected": { "hourlyMg": 1.2 },
+      "tolerance": 0.0001
+    }
+  ],
+  "doseCases": [
+    {
+      "id": "definition-mg-per-kg",
+      "source": { "title": "Hand calculation: volume = dose x weight / concentration (definition; 2 mg/kg x 20 kg / 10 mg/mL)", "url": null },
+      "input": { "weightKg": 20, "dose": 2, "doseUnit": "mgPerKg", "concentrationMgPerMl": 10 },
+      "expected": { "totalMg": 40, "volumeMl": 4.0 },
+      "tolerance": 0.0001
+    },
+    {
+      "id": "definition-ug-per-kg-percent",
+      "source": { "title": "Hand calculation: 1% = 10 mg/mL; 500 mcg/kg x 4 kg = 2 mg; 2% lidocaine = 20 mg/mL gives 0.1 mL", "url": null },
+      "input": { "weightKg": 4, "dose": 500, "doseUnit": "ugPerKg", "concentrationMgPerMl": 20 },
+      "expected": { "totalMg": 2, "volumeMl": 0.1 },
+      "tolerance": 0.0001
+    }
+  ]
+}

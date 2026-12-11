@@ -1,0 +1,59 @@
+{
+  "calculator": "shock-bolus",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "bristol-q4-cat-4.7kg-25mlkg-30min",
+      "source": {
+        "title": "University of Bristol Clinical Skills Lab, IV Fluid Therapy Calculations (CSL_A10), answer 4: 4.7 kg x 25 mL/kg = 117.5 mL over 30 min; 117.5 x 2 = 235 mL/hr",
+        "url": "https://www.bristol.ac.uk/media-library/sites/vetscience/documents/clinical-skills/IV%20Fluid%20Therapy%20Calculations.pdf"
+      },
+      "input": { "species": "cat", "weightKg": 4.7, "mlPerKg": 25, "aliquots": 1, "minutesPerAliquot": 30 },
+      "expected": { "totalMl": 117.5, "totalMlDisplayed": 118, "aliquotMl": 117.5, "aliquotMlPerKg": 25, "pumpMlPerHour": 235.0, "warnings": ["aliquotAboveAAHA2024BolusRange"] },
+      "tolerance": 1e-9,
+      "note": "25 mL/kg in one push is above the AAHA 2024 cat bolus range (5-10 mL/kg): hint only. Total 25 is below the 55 mL/kg shock dose."
+    },
+    {
+      "id": "bristol-q3-answer-dog-35kg-10mlkg-10min",
+      "source": {
+        "title": "University of Bristol Clinical Skills Lab, IV Fluid Therapy Calculations (CSL_A10), answer 3: 35 kg x 10 mL/kg = 350 mL over 10 minutes; 2100 mL over 1 hour (the question text says 30 mL/kg over 20 min; only the answer's numbers are used)",
+        "url": "https://www.bristol.ac.uk/media-library/sites/vetscience/documents/clinical-skills/IV%20Fluid%20Therapy%20Calculations.pdf"
+      },
+      "input": { "species": "dog", "weightKg": 35, "mlPerKg": 10, "aliquots": 1, "minutesPerAliquot": 10 },
+      "expected": { "totalMl": 350, "totalMlDisplayed": 350, "aliquotMl": 350, "aliquotMlPerKg": 10, "pumpMlPerHour": 2100.0, "warnings": [] },
+      "tolerance": 1e-9
+    },
+    {
+      "id": "aaha2013-dog-90mlkg-in-quarters",
+      "source": {
+        "title": "2013 AAHA/AAFP Fluid Therapy Guidelines: shock rates 80-90 mL/kg (dog); 'Begin by rapidly administering 25% of the calculated shock dose.' 20 kg x 90 = 1800 mL; / 4 = 450 mL = 22.5 mL/kg each",
+        "url": "https://catvets.com/wp-content/uploads/2024/01/FluidTherapyImplementationToolkit.pdf"
+      },
+      "input": { "species": "dog", "weightKg": 20, "mlPerKg": 90, "aliquots": 4, "minutesPerAliquot": null },
+      "expected": { "totalMl": 1800, "totalMlDisplayed": 1800, "aliquotMl": 450, "aliquotMlDisplayed": 450, "aliquotMlPerKg": 22.5, "warnings": ["aliquotAboveAAHA2024BolusRange"] },
+      "tolerance": 1e-9,
+      "note": "90 mL/kg equals the dog shock dose upper bound, so no total warning (warn only above 90). 22.5 mL/kg per push is above AAHA 2024's 15-20: hint."
+    },
+    {
+      "id": "cat-above-shock-dose",
+      "source": {
+        "title": "2013 AAHA/AAFP Fluid Therapy Guidelines: shock rates 50-55 mL/kg IV in cats; warn above 55. 4 kg x 60 = 240 mL",
+        "url": "https://catvets.com/wp-content/uploads/2024/01/FluidTherapyImplementationToolkit.pdf"
+      },
+      "input": { "species": "cat", "weightKg": 4, "mlPerKg": 60, "aliquots": 6, "minutesPerAliquot": 15 },
+      "expected": { "totalMl": 240, "totalMlDisplayed": 240, "aliquotMl": 40, "aliquotMlDisplayed": 40, "aliquotMlPerKg": 10, "pumpMlPerHour": 160.0, "warnings": ["totalAboveShockDose"] },
+      "tolerance": 1e-9,
+      "note": "10 mL/kg per push is the top of the AAHA 2024 cat range, so no per-bolus hint. 40 mL / 15 min x 60 = 160 mL/hr."
+    },
+    {
+      "id": "aaha2024-dog-15mlkg",
+      "source": {
+        "title": "2024 AAHA Fluid Therapy Guidelines p. 138: 'bolus of 5-10 mL/kg (cats) and 15-20 mL/kg (dogs) over 15-30 min'. 10 kg x 15 = 150 mL; over 15 min = 600 mL/hr",
+        "url": "https://24051120.fs1.hubspotusercontent-na1.net/hubfs/24051120/Guidelines%20PDFs/2024%20Fluid%20Therapy/2024%20AAHA%20Fluid%20Therapy%20Guidelines-1.pdf"
+      },
+      "input": { "species": "dog", "weightKg": 10, "mlPerKg": 15, "aliquots": 1, "minutesPerAliquot": 15 },
+      "expected": { "totalMl": 150, "totalMlDisplayed": 150, "aliquotMl": 150, "aliquotMlPerKg": 15, "pumpMlPerHour": 600.0, "warnings": [] },
+      "tolerance": 1e-9
+    }
+  ]
+}
