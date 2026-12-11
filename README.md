@@ -26,6 +26,7 @@ in its file.
 | `due-date.json` | due-date | 1 | 11 |
 | `energy.json` | energy | 1 | 7 |
 | `fluids.json` | fluids | 1 | 8 |
+| `iris.json` | iris-ckd-staging | 1 | 79 |
 | `osmolality.json` | osmolality | 1 | 10 |
 | `potassium.json` | potassium | 1 | 19 |
 | `shock-bolus.json` | shock-bolus | 1 | 5 |
@@ -59,9 +60,9 @@ Use any language: read the JSON, compute the result from `input`, and compare ea
 
 - A case passes when |your result − expected| ≤ `tolerance`. `tolerance` is one number for every field, or
   one per field.
-- `cat-age.json`, `diet.json`, `due-date.json` and the `dripCases` in `fluids.json` have no `tolerance`:
-  their results are whole numbers (years, grams, drops per minute), quarter cans and calendar dates, and are
-  compared exactly.
+- `cat-age.json`, `diet.json`, `due-date.json`, `iris.json` and the `dripCases` in `fluids.json` have no
+  `tolerance`: their results are whole numbers (years, grams, drops per minute), quarter cans, calendar dates
+  and IRIS stages and substages, and are compared exactly.
 - Fields named `display…` are the value as the app shows it, after rounding.
 
 `run-example.mjs` does this for two calculators (energy requirement and serum osmolality):

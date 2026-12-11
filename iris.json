@@ -1,0 +1,1547 @@
+{
+  "calculator": "iris-ckd-staging",
+  "formulaVersion": 1,
+  "cases": [
+    {
+      "id": "cat-crea-1.54-mgdl",
+      "specRow": "1",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 1.54,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 1,
+        "creatinineStage": 1,
+        "earlySdma": false,
+        "creatinineReadAs": 1.5
+      },
+      "note": "1.5 is below the cat stage 2 start, 1.6"
+    },
+    {
+      "id": "cat-crea-1.55-mgdl",
+      "specRow": "2",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 1.55,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 1.6
+      },
+      "note": "read as 1.6 (half up)"
+    },
+    {
+      "id": "cat-crea-2.84-mgdl",
+      "specRow": "3",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 2.84,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 2.8
+      }
+    },
+    {
+      "id": "cat-crea-2.85-mgdl",
+      "specRow": "4",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 2.85,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "earlySdma": false,
+        "creatinineReadAs": 2.9
+      }
+    },
+    {
+      "id": "cat-crea-5.05-mgdl",
+      "specRow": "5",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 5.05,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 4,
+        "creatinineStage": 4,
+        "earlySdma": false,
+        "creatinineReadAs": 5.1,
+        "notes": [
+          "creatinineStage4BunCheck"
+        ]
+      }
+    },
+    {
+      "id": "cat-crea-139.5-umol",
+      "specRow": "6",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 139.5,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 140
+      },
+      "note": "read as 140; never converted from mg/dL"
+    },
+    {
+      "id": "cat-crea-250.5-umol",
+      "specRow": "7",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 250.5,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "earlySdma": false,
+        "creatinineReadAs": 251
+      }
+    },
+    {
+      "id": "cat-crea-441-umol",
+      "specRow": "8",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 441,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 4,
+        "creatinineStage": 4,
+        "earlySdma": false,
+        "creatinineReadAs": 441,
+        "notes": [
+          "creatinineStage4BunCheck"
+        ]
+      }
+    },
+    {
+      "id": "dog-crea-1.34-mgdl",
+      "specRow": "9",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 1.34,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 1,
+        "creatinineStage": 1,
+        "earlySdma": false,
+        "creatinineReadAs": 1.3
+      }
+    },
+    {
+      "id": "dog-crea-1.35-mgdl",
+      "specRow": "10",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 1.35,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 1.4
+      }
+    },
+    {
+      "id": "dog-crea-1.5-mgdl",
+      "specRow": "11",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 1.5,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 1.5
+      },
+      "note": "a cat at 1.5 mg/dL is stage 1"
+    },
+    {
+      "id": "dog-crea-124.4-umol",
+      "specRow": "12",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 124.4,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 1,
+        "creatinineStage": 1,
+        "earlySdma": false,
+        "creatinineReadAs": 124
+      }
+    },
+    {
+      "id": "dog-crea-124.5-umol",
+      "specRow": "13",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 124.5,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 125
+      }
+    },
+    {
+      "id": "dog-crea-251-umol",
+      "specRow": "14",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 251,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "earlySdma": false,
+        "creatinineReadAs": 251
+      }
+    },
+    {
+      "id": "dog-crea-5.04-mgdl",
+      "specRow": "15",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 5.04,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "earlySdma": false,
+        "creatinineReadAs": 5.0
+      }
+    },
+    {
+      "id": "cat-sdma-17.4",
+      "specRow": "16",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "sdmaUgPerDl": 17.4
+      },
+      "expected": {
+        "stage": 1,
+        "sdmaStage": 1,
+        "earlySdma": true
+      },
+      "note": "read as 17; above 14 (p. 2)"
+    },
+    {
+      "id": "cat-sdma-17.5",
+      "specRow": "17",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "sdmaUgPerDl": 17.5
+      },
+      "expected": {
+        "stage": 2,
+        "sdmaStage": 2,
+        "earlySdma": false
+      },
+      "note": "read as 18"
+    },
+    {
+      "id": "cat-sdma-26",
+      "specRow": "18",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "sdmaUgPerDl": 26
+      },
+      "expected": {
+        "stage": 3,
+        "sdmaStage": 3,
+        "earlySdma": false
+      },
+      "note": "SDMA alone"
+    },
+    {
+      "id": "dog-sdma-35",
+      "specRow": "19",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "sdmaUgPerDl": 35
+      },
+      "expected": {
+        "stage": 2,
+        "sdmaStage": 2,
+        "earlySdma": false
+      }
+    },
+    {
+      "id": "dog-sdma-36",
+      "specRow": "20",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "sdmaUgPerDl": 36
+      },
+      "expected": {
+        "stage": 3,
+        "sdmaStage": 3,
+        "earlySdma": false
+      }
+    },
+    {
+      "id": "dog-sdma-55",
+      "specRow": "21",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "sdmaUgPerDl": 55
+      },
+      "expected": {
+        "stage": 4,
+        "sdmaStage": 4,
+        "earlySdma": false
+      }
+    },
+    {
+      "id": "cat-sdma-14",
+      "specRow": "22",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "sdmaUgPerDl": 14
+      },
+      "expected": {
+        "stage": 1,
+        "sdmaStage": 1,
+        "earlySdma": false
+      },
+      "note": "14 is not above 14"
+    },
+    {
+      "id": "cat-crea-1.2-sdma-18",
+      "specRow": "23",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 1.2,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 18
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 1,
+        "sdmaStage": 2,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 1.2
+      },
+      "note": "the p. 2 table puts 18 in stage 2; p. 3 text says \">18\""
+    },
+    {
+      "id": "cat-crea-2.0-sdma-26",
+      "specRow": "24",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 2.0,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 26
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 2,
+        "sdmaStage": 3,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 2.0
+      }
+    },
+    {
+      "id": "dog-crea-2.0-sdma-35",
+      "specRow": "25",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 2.0,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 35
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "sdmaStage": 2,
+        "raised": false,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 2.0
+      },
+      "note": "a dog needs SDMA above 35"
+    },
+    {
+      "id": "dog-crea-2.0-sdma-36",
+      "specRow": "26",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 2.0,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 36
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 2,
+        "sdmaStage": 3,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 2.0
+      }
+    },
+    {
+      "id": "dog-crea-300-umol-sdma-55",
+      "specRow": "27",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 300,
+        "creatinineUnit": "umol/L",
+        "sdmaUgPerDl": 55
+      },
+      "expected": {
+        "stage": 4,
+        "creatinineStage": 3,
+        "sdmaStage": 4,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 300
+      },
+      "note": "creatinine stage 3, so no BUN line"
+    },
+    {
+      "id": "cat-crea-3.5-sdma-20",
+      "specRow": "28",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 3.5,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 20
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "sdmaStage": 2,
+        "raised": false,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 3.5
+      },
+      "note": "a lower SDMA does not lower the stage"
+    },
+    {
+      "id": "cat-crea-1.2-sdma-45",
+      "specRow": "29",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 1.2,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 45
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 1,
+        "sdmaStage": 4,
+        "raised": true,
+        "far": true,
+        "earlySdma": false,
+        "creatinineReadAs": 1.2
+      },
+      "note": "up one stage only; SDMA two or more stages above"
+    },
+    {
+      "id": "dog-crea-1.2-sdma-30",
+      "specRow": "30",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 1.2,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 30
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 1,
+        "sdmaStage": 2,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 1.2
+      },
+      "note": "a cat's SDMA 30 is stage 3"
+    },
+    {
+      "id": "cat-crea-1.2-sdma-15",
+      "specRow": "31",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 1.2,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 15
+      },
+      "expected": {
+        "stage": 1,
+        "creatinineStage": 1,
+        "sdmaStage": 1,
+        "raised": false,
+        "far": false,
+        "earlySdma": true,
+        "creatinineReadAs": 1.2
+      }
+    },
+    {
+      "id": "cat-upc-0.4",
+      "specRow": "32",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 4 (UPC substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "upc": 0.4
+      },
+      "expected": {
+        "upcSubstage": "borderline proteinuric"
+      }
+    },
+    {
+      "id": "cat-upc-0.41",
+      "specRow": "33",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 4 (UPC substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "upc": 0.41
+      },
+      "expected": {
+        "upcSubstage": "proteinuric"
+      }
+    },
+    {
+      "id": "dog-upc-0.45",
+      "specRow": "34",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 4 (UPC substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "upc": 0.45
+      },
+      "expected": {
+        "upcSubstage": "borderline proteinuric"
+      },
+      "note": "a cat's 0.45 is proteinuric"
+    },
+    {
+      "id": "dog-upc-0.51",
+      "specRow": "35",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 4 (UPC substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "upc": 0.51
+      },
+      "expected": {
+        "upcSubstage": "proteinuric"
+      }
+    },
+    {
+      "id": "cat-sbp-139",
+      "specRow": "36a",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "systolicMmHg": 139
+      },
+      "expected": {
+        "bloodPressureSubstage": "normotensive"
+      }
+    },
+    {
+      "id": "cat-sbp-140",
+      "specRow": "36b",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "systolicMmHg": 140
+      },
+      "expected": {
+        "bloodPressureSubstage": "prehypertensive"
+      }
+    },
+    {
+      "id": "cat-sbp-159",
+      "specRow": "36c",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "systolicMmHg": 159
+      },
+      "expected": {
+        "bloodPressureSubstage": "prehypertensive"
+      }
+    },
+    {
+      "id": "cat-sbp-160",
+      "specRow": "36d",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "systolicMmHg": 160
+      },
+      "expected": {
+        "bloodPressureSubstage": "hypertensive"
+      }
+    },
+    {
+      "id": "cat-sbp-179",
+      "specRow": "36e",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "systolicMmHg": 179
+      },
+      "expected": {
+        "bloodPressureSubstage": "hypertensive"
+      }
+    },
+    {
+      "id": "cat-sbp-180",
+      "specRow": "36f",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "systolicMmHg": 180
+      },
+      "expected": {
+        "bloodPressureSubstage": "severely hypertensive"
+      }
+    },
+    {
+      "id": "iris-example-1",
+      "specRow": "37",
+      "source": {
+        "title": "IRIS Staging of CKD (modified 2026), p. 7, Example 1",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 200,
+        "creatinineUnit": "umol/L",
+        "sdmaUgPerDl": 22,
+        "upc": 0.32,
+        "systolicMmHg": 200
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "sdmaStage": 2,
+        "raised": false,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 200,
+        "upcSubstage": "borderline proteinuric",
+        "bloodPressureSubstage": "severely hypertensive",
+        "resultLine": "IRIS CKD stage 2, borderline proteinuric, severely hypertensive"
+      }
+    },
+    {
+      "id": "iris-example-1-mgdl",
+      "specRow": "38",
+      "source": {
+        "title": "IRIS Staging of CKD (modified 2026), p. 7, Example 1, creatinine in mg/dL",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 2.3,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 22,
+        "upc": 0.32,
+        "systolicMmHg": 200
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "sdmaStage": 2,
+        "raised": false,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 2.3,
+        "upcSubstage": "borderline proteinuric",
+        "bloodPressureSubstage": "severely hypertensive"
+      }
+    },
+    {
+      "id": "iris-example-1-after-treatment",
+      "specRow": "39",
+      "source": {
+        "title": "IRIS Staging of CKD (modified 2026), p. 7, Example 1, after treatment",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 220,
+        "creatinineUnit": "umol/L",
+        "sdmaUgPerDl": 24,
+        "upc": 0.12,
+        "systolicMmHg": 155,
+        "systolicOnTreatment": true
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "sdmaStage": 2,
+        "raised": false,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 220,
+        "upcSubstage": "non-proteinuric",
+        "bloodPressureSubstage": "prehypertensive",
+        "bloodPressureTreating": true,
+        "resultLine": "IRIS CKD stage 2, non-proteinuric, prehypertensive (treating)"
+      }
+    },
+    {
+      "id": "iris-example-2",
+      "specRow": "40",
+      "source": {
+        "title": "IRIS Staging of CKD (modified 2026), p. 7, Example 2",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 230,
+        "creatinineUnit": "umol/L",
+        "sdmaUgPerDl": 39,
+        "upc": 0.8,
+        "systolicMmHg": 155
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 2,
+        "sdmaStage": 3,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 230,
+        "upcSubstage": "proteinuric",
+        "bloodPressureSubstage": "prehypertensive",
+        "resultLine": "IRIS CKD stage 3, proteinuric, prehypertensive"
+      }
+    },
+    {
+      "id": "iris-example-2-mgdl",
+      "specRow": "41",
+      "source": {
+        "title": "IRIS Staging of CKD (modified 2026), p. 7, Example 2, creatinine in mg/dL",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 2.6,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 39,
+        "upc": 0.8,
+        "systolicMmHg": 155
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 2,
+        "sdmaStage": 3,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 2.6,
+        "upcSubstage": "proteinuric",
+        "bloodPressureSubstage": "prehypertensive"
+      }
+    },
+    {
+      "id": "iris-example-2-after-treatment",
+      "specRow": "42",
+      "source": {
+        "title": "IRIS Staging of CKD (modified 2026), p. 7, Example 2, after treatment",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 240,
+        "creatinineUnit": "umol/L",
+        "sdmaUgPerDl": 42,
+        "upc": 0.4,
+        "upcOnTreatment": true,
+        "systolicMmHg": 155
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 2,
+        "sdmaStage": 3,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 240,
+        "upcSubstage": "borderline proteinuric",
+        "upcTreating": true,
+        "bloodPressureSubstage": "prehypertensive",
+        "resultLine": "IRIS CKD stage 3, borderline proteinuric (treating), prehypertensive"
+      }
+    },
+    {
+      "id": "dog-crea-10-mgdl-bun-check",
+      "specRow": "G4",
+      "source": {
+        "title": "Vetrule rule: any creatinine in stage 4 shows a line to check it is not the BUN (IRIS Staging of CKD 2026, p. 2 table)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 10,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 4,
+        "creatinineStage": 4,
+        "earlySdma": false,
+        "creatinineReadAs": 10,
+        "notes": [
+          "creatinineStage4BunCheck"
+        ]
+      }
+    },
+    {
+      "id": "compare-same-stage",
+      "specRow": "G9",
+      "source": {
+        "title": "Vetrule rule: an earlier test is staged with the same rules and compared (IRIS Staging of CKD 2026, p. 1: at least two occasions)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 2.3,
+        "creatinineUnit": "mg/dL",
+        "earlier": {
+          "creatinine": 2.1
+        }
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 2.3,
+        "compare": {
+          "earlierStage": 2,
+          "same": true
+        }
+      }
+    },
+    {
+      "id": "compare-different-stage",
+      "specRow": "G10",
+      "source": {
+        "title": "Vetrule rule: an earlier test is staged with the same rules and compared (IRIS Staging of CKD 2026, p. 1)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 3.1,
+        "creatinineUnit": "mg/dL",
+        "earlier": {
+          "creatinine": 2.6
+        }
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "earlySdma": false,
+        "creatinineReadAs": 3.1,
+        "compare": {
+          "earlierStage": 2,
+          "same": false
+        }
+      }
+    },
+    {
+      "id": "compare-different-tests",
+      "specRow": "G11",
+      "source": {
+        "title": "Vetrule rule: tests are compared only when both have the same markers",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 2.3,
+        "creatinineUnit": "mg/dL",
+        "earlier": {
+          "sdmaUgPerDl": 20
+        }
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 2.3,
+        "compare": {
+          "mismatch": true
+        }
+      }
+    }
+  ],
+  "dogBoundaryCases": [
+    {
+      "id": "dog-crea-2.84-mgdl",
+      "specRow": "D1",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 2.84,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 2.8
+      }
+    },
+    {
+      "id": "dog-crea-2.85-mgdl",
+      "specRow": "D2",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 2.85,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "earlySdma": false,
+        "creatinineReadAs": 2.9
+      }
+    },
+    {
+      "id": "dog-crea-5.05-mgdl",
+      "specRow": "D3",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 5.05,
+        "creatinineUnit": "mg/dL"
+      },
+      "expected": {
+        "stage": 4,
+        "creatinineStage": 4,
+        "earlySdma": false,
+        "creatinineReadAs": 5.1,
+        "notes": [
+          "creatinineStage4BunCheck"
+        ]
+      }
+    },
+    {
+      "id": "dog-crea-250.4-umol",
+      "specRow": "D4",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 250.4,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 2,
+        "earlySdma": false,
+        "creatinineReadAs": 250
+      }
+    },
+    {
+      "id": "dog-crea-250.5-umol",
+      "specRow": "D5",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 250.5,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "earlySdma": false,
+        "creatinineReadAs": 251
+      }
+    },
+    {
+      "id": "dog-crea-440-umol",
+      "specRow": "D6",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 440,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "earlySdma": false,
+        "creatinineReadAs": 440
+      }
+    },
+    {
+      "id": "dog-crea-441-umol",
+      "specRow": "D7",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 441,
+        "creatinineUnit": "umol/L"
+      },
+      "expected": {
+        "stage": 4,
+        "creatinineStage": 4,
+        "earlySdma": false,
+        "creatinineReadAs": 441,
+        "notes": [
+          "creatinineStage4BunCheck"
+        ]
+      }
+    },
+    {
+      "id": "dog-sdma-17.4",
+      "specRow": "D8",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "sdmaUgPerDl": 17.4
+      },
+      "expected": {
+        "stage": 1,
+        "sdmaStage": 1,
+        "earlySdma": true
+      },
+      "note": "read as 17; above 14 (p. 2)"
+    },
+    {
+      "id": "dog-sdma-17.5",
+      "specRow": "D9",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "sdmaUgPerDl": 17.5
+      },
+      "expected": {
+        "stage": 2,
+        "sdmaStage": 2,
+        "earlySdma": false
+      },
+      "note": "read as 18"
+    },
+    {
+      "id": "dog-sdma-54",
+      "specRow": "D10",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "sdmaUgPerDl": 54
+      },
+      "expected": {
+        "stage": 3,
+        "sdmaStage": 3,
+        "earlySdma": false
+      }
+    },
+    {
+      "id": "dog-crea-1.2-sdma-18",
+      "specRow": "D11",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 1.2,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 18
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 1,
+        "sdmaStage": 2,
+        "raised": true,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 1.2
+      }
+    },
+    {
+      "id": "dog-crea-3.0-sdma-54",
+      "specRow": "D12",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 3.0,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 54
+      },
+      "expected": {
+        "stage": 3,
+        "creatinineStage": 3,
+        "sdmaStage": 3,
+        "raised": false,
+        "far": false,
+        "earlySdma": false,
+        "creatinineReadAs": 3.0
+      },
+      "note": "a dog needs SDMA above 54 on stage 3"
+    },
+    {
+      "id": "dog-crea-1.2-sdma-40",
+      "specRow": "D13",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 2 table and p. 3 (SDMA above the creatinine stage)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 1.2,
+        "creatinineUnit": "mg/dL",
+        "sdmaUgPerDl": 40
+      },
+      "expected": {
+        "stage": 2,
+        "creatinineStage": 1,
+        "sdmaStage": 3,
+        "raised": true,
+        "far": true,
+        "earlySdma": false,
+        "creatinineReadAs": 1.2
+      },
+      "note": "up one stage only; SDMA two stages above"
+    },
+    {
+      "id": "dog-upc-0.19",
+      "specRow": "D14",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 4 (UPC substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "upc": 0.19
+      },
+      "expected": {
+        "upcSubstage": "non-proteinuric"
+      }
+    },
+    {
+      "id": "dog-upc-0.2",
+      "specRow": "D15",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 4 (UPC substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "upc": 0.2
+      },
+      "expected": {
+        "upcSubstage": "borderline proteinuric"
+      }
+    },
+    {
+      "id": "dog-upc-0.5",
+      "specRow": "D16",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 4 (UPC substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "upc": 0.5
+      },
+      "expected": {
+        "upcSubstage": "borderline proteinuric"
+      }
+    },
+    {
+      "id": "dog-sbp-139",
+      "specRow": "D17a",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "systolicMmHg": 139
+      },
+      "expected": {
+        "bloodPressureSubstage": "normotensive"
+      },
+      "note": "the same cut-offs as cats (p. 5)"
+    },
+    {
+      "id": "dog-sbp-140",
+      "specRow": "D17b",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "systolicMmHg": 140
+      },
+      "expected": {
+        "bloodPressureSubstage": "prehypertensive"
+      },
+      "note": "the same cut-offs as cats (p. 5)"
+    },
+    {
+      "id": "dog-sbp-159",
+      "specRow": "D17c",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "systolicMmHg": 159
+      },
+      "expected": {
+        "bloodPressureSubstage": "prehypertensive"
+      },
+      "note": "the same cut-offs as cats (p. 5)"
+    },
+    {
+      "id": "dog-sbp-160",
+      "specRow": "D17d",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "systolicMmHg": 160
+      },
+      "expected": {
+        "bloodPressureSubstage": "hypertensive"
+      },
+      "note": "the same cut-offs as cats (p. 5)"
+    },
+    {
+      "id": "dog-sbp-179",
+      "specRow": "D17e",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "systolicMmHg": 179
+      },
+      "expected": {
+        "bloodPressureSubstage": "hypertensive"
+      },
+      "note": "the same cut-offs as cats (p. 5)"
+    },
+    {
+      "id": "dog-sbp-180",
+      "specRow": "D17f",
+      "source": {
+        "title": "Hand calculation from IRIS Staging of CKD (modified 2026), p. 5 (blood pressure substages)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "systolicMmHg": 180
+      },
+      "expected": {
+        "bloodPressureSubstage": "severely hypertensive"
+      },
+      "note": "the same cut-offs as cats (p. 5)"
+    }
+  ],
+  "errorCases": [
+    {
+      "id": "cat-crea-38-mgdl",
+      "specRow": "G1",
+      "source": {
+        "title": "Vetrule rule: creatinine above 15 mg/dL is refused as a probable BUN; stage 4 starts above 5.0 mg/dL (IRIS 2026 p. 2)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 38,
+        "creatinineUnit": "mg/dL"
+      },
+      "expectedError": "creatinineAbove15MgDl"
+    },
+    {
+      "id": "dog-crea-210-mgdl",
+      "specRow": "G2",
+      "source": {
+        "title": "Vetrule rule: creatinine of 100 mg/dL or more is refused: BUN, or the unit is umol/L",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "dog",
+        "creatinine": 210,
+        "creatinineUnit": "mg/dL"
+      },
+      "expectedError": "creatinineBunOrUmol"
+    },
+    {
+      "id": "no-species",
+      "specRow": "G5",
+      "source": {
+        "title": "Vetrule rule: nothing is staged until the species is chosen; the cut-offs differ (IRIS 2026 p. 2)",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "creatinine": 2.3,
+        "creatinineUnit": "mg/dL"
+      },
+      "expectedError": "noSpecies"
+    },
+    {
+      "id": "no-unit",
+      "specRow": "G6",
+      "source": {
+        "title": "Vetrule rule: nothing is staged until the creatinine unit is chosen",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinine": 2.3
+      },
+      "expectedError": "noUnit"
+    },
+    {
+      "id": "ambiguous-1,500",
+      "specRow": "G7",
+      "source": {
+        "title": "Vetrule rule: an ambiguous number such as 1,500 is refused, not guessed",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinineText": "1,500",
+        "creatinineUnit": "umol/L"
+      },
+      "expectedError": "ambiguousNumber"
+    },
+    {
+      "id": "three-decimals",
+      "specRow": "G8",
+      "source": {
+        "title": "Vetrule rule: at most 2 decimals in every field",
+        "url": "https://www.iris-kidney.com/s/IRIS_staging_guidelines-2026.pdf"
+      },
+      "input": {
+        "species": "cat",
+        "creatinineText": "2.845",
+        "creatinineUnit": "mg/dL"
+      },
+      "expectedError": "tooManyDecimals"
+    }
+  ]
+}
